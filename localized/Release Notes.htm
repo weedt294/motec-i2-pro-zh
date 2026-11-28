@@ -1,0 +1,1632 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<meta content="en-au" http-equiv="Content-Language" />
+	<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+	<meta http-equiv='X-UA-Compatible' content='IE=edge'/>
+	<title>MoTeC i2 Pro(164) 软件发布说明(.1.1.6.0904)</title>
+ <style type="text/css">
+<!--
+body {
+	font-family: "Arial Narrow";
+	font-size: 13pt;
+	background-color: #d2d2d2;
+}
+h1, h2, h3, h4, h5
+{
+  font-weight: bold;
+}
+h1 {
+	font-size: 32pt;
+}
+h2 {
+  font-size: 24pt;
+}
+h3 {
+  font-size: 20pt;
+}
+h4 {
+  font-size: 16pt;
+}
+h5 {
+	font-size: 13pt;
+	margin: 0px;
+	margin-top: 16px;
+}
+.release {
+  padding: 0px;
+  background-color: #e0e0e0;
+}
+.current > div {
+  background-color: white;
+}
+.history > div {
+	margin-top: 12px;
+}
+
+.logo {
+	margin: auto;
+}
+.logo h1 {
+	padding-left: 12px;
+}
+.logo div {
+	width: 185px;
+    height: 60px;
+	background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAA8CAIAAAC1soxgAAAAK3RFWHRDcmVhdGlvbiBUaW1lAFR1ZSAzIEp1bCAyMDE4IDE2OjQwOjA1ICsxMDAwwvkHqgAAAAd0SU1FB+IHAwYvDsbkCg8AAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAEZ0FNQQAAsY8L/GEFAAARJElEQVR42u1d+VcURx4fExMjXmAgogwKKBJRuSF4IYqgBKMCERHFA6Mm8SCHSVSMGhMvRCEqiBdEReUYhnuA4T7lUDz2ymbf22Tfy9tkXdH9E/YDE5um69s9AwwMytT7/gA9VdXfqvrU96pvd8sePfqzkYykC8nEfmhubinKUiqSryiTLhlpCNBFxcUrKmXe3bttumLl3r37yqs/qEMif53+zlNrl2dy56dGGgLULnfuWGtrl19mzC2K2JKbdvv+/YdSWKkur1KHRv7XxvWJlZORhjL9butRGLm1ob6RxkphRtbf3BYbnEsjDR5qW/BuWVGJECsVJWU/ui1ia7dbOT2zcv6fkV52wiq3k3CZH1hf19CFldbWe5VBawSVoIkaF6/IjDmc88MNlSJHlaU00ktMMFIzv4hpnRf4xNpFgITCdVva2h78gZXM+HPt3Wv8NNsnK+F82737BvfTjDSQ1NpyN+PbE7/M8OaD4bGNW861tA6sPHz4pzt+q/i//ejiW5ybb3C+jWQoyr+Z/vOMuXxIlLy/oQMr5SXqx7Zu3NXfbN2VV1INzq6RDEtZp+IfT+lyh//l8E7TnWZZ1tmkJ3LnLgSFbYKkMTivRjIswfyo9Q/ucnEmu+bdSpfd2n+Iu/TMyskoVF5Eun//YUPDnbKyipISdUVF1Z07zX3vM+NE3FMOK3LnjITzsht79ndFYKZ61tfW63EMubl5mzdHSZTMTIV0D+fOnZdovmXLB2p1uV5YzcsrQG9ReipHjx4bAHyo1WUHDx4OClru4OBgYWFhamo6duxYMzOzCRMs3d3dt27dplTmsuFXHak0v/CptfPz0InzzdgzsrQvurDy99k+LS139TieiIh1MsmSnHxRonllZTWGLdHc2tq67rn330cCUGT6K3v2fNGvKElJSfXzW2JiYiLNxhtvvLFy5aqqqupe3KW+ruE/Nm7iWHHSJ1YaG5vs7OykB5OVJSVXIDikm4eEhOqF1ebm1hkzZugLKK+88kpRkaqfgFJcXOrv7w8Q6M6Po6NjYWGP+Wmob/zNzmOAsHL1asrw4cMlxoBfITnEmufk5I0ZM0ai+auvvpqYeEEvrKanZ0qz2qMyc+as/kAJfI5jx46/+eabvWBp+nSHmpq6wYuVyMgN0gOAZsWGFhOz7723Qrq5ubl5U1OLXljdsWOnvoCCsnPnLr0Dpa3twa5du19//fVecxUeHj5IsYKxWVlZSXMPDXVPJDScmnrttddek24eHByiF1aBy7fffltfQBk5cqRWg72nhFmKjIyEausLYxDSsN8HI1bS0m5p5R62OmmlA2deXl7SbYcNG3b+fKJeWM3OzumR+pcuMA5aW+/pFysQexJAgS6GiJXLraGe8LcEb/v3xwxGrGAfaJ3WwMBAsu3x4yelx4wil8v15QHBsd+3L4YkLBJpx0CkiTW5cuWqfoFy+PA3YrYU3EA4XCpVsSZ8+uDBI9iwq1eHidXvkSswQFiBGWFvb68VKxs3bmLbwnuCIaa1LVxBHZnBDNbXN8CIrqqqkUgQJCku7jR769GjR/fUrYBZVl1dCx4wuh6FxRWK7LFjx7I8QKyGh6+tqKgipTJ+IifN19dX97sPEFZ0sTZkHUGIL9m2n3++R2vDTg8oSYIBKHjMcnT0J3PnzoN8xj7D5EKMQ2fDSfnww4/gZOkya0uW+LN39/b2vqftBB6dl5VVHDnyLWQndj+MmGGdBcbppEmTli9/D/xrBW5Dwx1Hx5ksA+gtJuaARMOSEjU5/xjOoMNKVFSU1vVGOX78hKBhZ/BtgtaGUMxiYWxIkeTki97eczChEj1gs27f/qH0YCEJgDMK4lribNjuERHrLCwsJBgAfBctWiQRdMaigkPAi90nAAqGKY1UchrBle6LOBBYwZ6bMmWKLrLh6tUUwQh1sXJQ4E6Tt4Zq8PFZqHukJCAgQGK8UECs2QQIFhQUiTWB/D948PD48eN1ZGDatGlicMnKUpBwj4zcoHUJMJOWlkS8G6bP4MJKenoGuxs0O4n/r4mJCRwQfkPoBVI3syUh4Sx7X0j1iRMn6rhIXPnyy6/EppsM8MyePVtMjMMoCQ8P76lnu2xZICskcGXxYj+2Mnx7XSz6mpq6ESNGCNpiwhUK5eDCyubNhAICo9hD/CvYfGp1GX92AgKW8itgV5EqADtGEILE4p04Eds7vxf+FCxfdhRYkrfeeout/+mnn4kBxc9vCblJpAvYvnEjTdBbSkoqOxxstrNnz+myBFjE9PRMAQEoPTpH7HesYMrs7aezM+Lo6Dhr1iz+FZh4sN24htBHgqDk/PkLSDEDw1CwsxMTL0ifBkgULADp5aJPcl3JrQm1Gxoa2jsGULZt287vDSsKYcNWEwtH9RP1O1auX79BxqGjorbY2Njyr0CcciPHTT09uwXfTE1Nt27dRlp28fEJ/DvCRhE7IoEcBkZXrQqGMyJxjLJvHxGhQiu2ppOTExlng7AhA0KYCjCwdm0EPK+QkFBSUMk6dsV8vhrCiFhLBf3rK/Y4WLDywQdb2bnAkl+4kDx+fLfVWrDAh2sFDSJQ8zBySYWNTup5Dzhh5ebNm0cuAHxjyCrOuc3PLxQ79N6xY6dgFHCyIPbYmh999DE75Nu300kj1NbWLikpme9dgwfBJGgKtg0fguThFIYjdnb2QmIF8zJ16lR2nNOnO8CqF1hb2LjcwtjY2PB/Mjc3v3nz9rhx49iu3n03iH/Hr78+SG5of39/1gb85psjpD3BHvUB2awzBSEBrS+o2dTU4urqyvbp4uJaVlbBThEYYytj0jgcYA5ZJQ62v/pq70ACpd+xkpGRRS7Gxx/vgPoX/AQVwwlw/k/4e/fu6O++OyqjSkLC99ztamvryUwo6HXy/FmhyCbd6X379gtqknFP2OasuRATc4B1fMzMzIqLS8kpWrp0Gdsz9BQXl8MmYV2YUaNG6Sv9b7BgBcvPTgTsQXjRBw8eElzHFTQpLS0TRI2sra3h5vj6+rJdQd9XVdVwt4uO/oStAyGvVOaS7OXm5rFYwUqfO3deoIDI+BDUq3A2G+6QqmrDho0qVTFLRUUq8ujDx2chZ6+QCsjb23uAgdK/WEFDBwfiHAeKFj+xMNJYarD7GAwdLi+vJD0gKCDOA4KKAarYOp999rkYh9iyLFbYk/rU1GusdERDNBd0uHfvPhlVhosXsj6HQrED9n7NyDQAVjCVZIQDLgApe2ESQgAIMkZh2UB9QAGRHlBc3Gnudqw5LOsMvUhkPx09eoztFgavwLUhU7SggASnCp3no0R0oKcF4+KiJhCobMwXw2QDMC82VrZt285OBMapCc46OTkLrqtUJQJDD9vu1Kk4SGPyxA6TWPv8GQPYDQsX+rJ1pBPSgoND2CZhYWv4dYAbgaGtKVArgt4SE5P0knZpbm7OKVZggq0A64c8T35RsQLrnUwkgN+o0cSC4wlIfmwmQSTGzc0NJl5lZTV5nhIQEMDdrrq6dvTo0YIKcFxhvYpxiC0rl8vZbgUPEmC12PgQMMEeXa1cubLvQOkc11KuW3hqbAVgt7GxSZdV2Lhxk7u7h4AOHPh6cGEFLjHpAWkikpDegiNyKysr2DGC9bh8uSN+evz4CXJOT58+w90O3hBbAdpE4hkqeNdsk8mTJwuCFuSTHwCZQE9BAfUuR5ot/Ajbpk2b2Qowh3VJK4bhzOYhAPcClBseK/CK2UGC0bS0W486HtPKFyAJSlpwBTpF8+IGP78lbFdYGP5DLqRJMX/+ArFTPcy1XE4YwoLYmtiTHwI99ajT/mWrYVDwYqBGdae4uDN8FJKyCiZ8fff3K7EE4R0SQhwyODu79DS9q3+xAm7IKcZFza69dOmy9KEaLFwNqgAIMgQXGBjIx4G39xy2TlDQcrF5JI8zgT947Pya5JMf4Fwj8Pi0a9dukUXtU1onhsl2C92an18o3RCWPqs6YRRKZ4QZACuYYjLIDXmuqQA3WBorWGaNWUN6N7iC69ztYBuR5idf8fMpKSmZZC8qKkpQk4xtkAfRZEhtzpy5YoIN1iuEq4AKCooE2QgrVtCPuYglTmgIJhd5dMqJ6kGEFUhyllEIZO7RB+k0uVGjRmnSVzFxZAgcpi4/BAeBTCZ9sW4tVi4lJZUM1UyaNKm2+5PbYk9+vP/+asF40a3A2NKUWbNmkbmV8PhIcPPDRRoi5R+KhYWFSlVMQhAbko3zokyYYCmRk2UYrGB2yJxQzA63aSA2JLASEbFOM2XwgEiDcfFiP/4dscvJA1ugk5/Ai4FER39CAgWKhk3fhG9Pnu6yKSMYF4kqrJlA5neC9QdB4o6mYKTAkKDnI0e+FZslWLjx8QkYO8YFiEAtYt5Iz07WKYn5sajBghWFQklmgnE5GZhZd3d3sSnAqnNGw8mTsWSd2NhT/DvCPBLL0YSm8/T0Wr8+EorfnMqT0pTVq8PYVLTdu6NJ9vhJNhz5+Cwke4aM3LlzF/Bx7dr1Q4cOe3l5kTEYVCMTDJTKXOmYDYwStNWkmovVwa9Qpn1/iY7+sULqeDhvXKiRPUbmFzhQXFeCvDhNMTMzY595hssj620BcNlwBaQjCWjBsbb0qLmCzSPxfBPW+8iR78i1hE9EarcelQ0bNmp9zMAAWOlUQI4su5pQvaZOWVmFWChi4sSJnDcI68HU1JStExAQwMqA/ftjeg0U8mn7vLwC8oCCTOwFwRToXcompgKqRGLTQw1pfY5OrEAJQpxLp/gbDCtiueaw0fh2ADmtkKL8ZIBTp+JID4h86Q2ARR7wShTcbsECn+rqWnIgcDTIdeXb1HzCYq9ZE97TtXRyctb6qDObIqg7CuPizugxyVLPWCHDDNgW/CNZuKykcnVwcOB0AaaeDC1IHIVcunSZlENkgScFNIg9Zoy7u7m5sa3IDHuOYGZ6e3vryAAcNzCg41sdiotLSXNYrMB+X7duPZla1Z9Y6cl7nTp1vMcIptjZ2fHRDd3M1oGk4Vus2L5yuTVbDS60BAOpqde0Ps0KPEVGRkp7j1gbgElwa8hLflCHpLq6huDgEIn3XGCTwFWBtdvTTCWwBO9P+vGRzs6toXTy8vrlBbPAyu+27t2wwn9f3L+neTVqCyfztyN0f3l5pYAEcQtsJrYOiL9l29oekHW0npnBcMaKwiuxtLQcM2YMFtjExAT4sLGxhaUMx7iqqlqrRwDQs7eGPNPFQsSuyMjICgtbgx0ybtw4k84CBuztp4eGhkKm6njsR3IF2RkUtByAgOQY2Vnwx4QJlh4enlFRW1JSUvXyDkExUhcVtwveF3dz79f891DmXjNAqkTfCbNWVKSCbZSTkwdp3OtDkF4TllatLoPTCwYAtb4ETAXU3NwKMaNQZCsUSpWqpNfg6yllnv7+WddnGZzT48/KMhPO4S8OLgXrtxrfb2skyEv+JxraJ7vmpt2WqQuL/2vT9d7sX6d55t9KNzivRjIsKRKTH/NRYd9hnHS8j7/FJ4j/8vWH7/iXl6gNzq6RDEUqZe4/nHz4kChfsfaR5jsfGSdPt/Nesw565OmnvJJqVEZDjWBmKc4m/TS7G1CeTHHJvpzyB1aam1oalwR3+7njK2buQFPGqfji3PxKdbmRXmKqKC1XZeemH4utWRbKfsGwLDRS83WgP75LBkD8PHOeoJLGM+r4btUUNyO9zDTZDav8lFl90F88/KrLKzUg6freYU7q9X/OnP+EamCkoUl/dV9clNX1Xohu31EtLSiqWxrSznzFzEhDjqa4lgevq3ouUQisgFqaWzPPnK1fsuqxrVvHZ3utnJ4aaWhQx1pbO/9u61EdFJZ94TIbzxT97ntNZTVcoVsnT6cdjTXSUKDbsWdgh0h8FOj/1vL1O6I73v4AAAAASUVORK5CYII=") no-repeat center;
+}
+
+.product {
+  background-color: black;
+  color: white;
+  font-size: 22pt;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+}
+.content {
+  padding: 0px 24px 12px 24px;
+}
+.content > ul {
+  margin: 8px;
+  padding-left: 16px;
+}
+
+.version {
+  background-color: #818284;
+  color: white;
+  font-size: 15pt;
+  font-weight: bold;
+}
+.version  > table {
+  width: 100%;
+  padding: 8px;
+}
+.revision {
+  width: 80%;
+  padding-left: 8px;
+}
+.date {
+  text-align: right;
+  padding-right: 8px;
+}
+
+.warning {
+  background-color: #ffb500;
+  margin: 24px auto 24px auto;
+  width: 95%;
+  font-size: larger;
+}
+.warning div {
+  padding: 16px;
+  width: 61px;
+  height: 57px;
+  background: url("data:image/png;base64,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") no-repeat center;
+}
+
+.release-notes {
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+}
+
+/* Collapse panels for extra content */
+.optional {
+  margin-top: 12px;
+}
+
+.optional-content {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.1s ease-out;
+}
+
+.collapsible {
+	background-color: transparent;
+    color: black;
+    cursor: pointer;
+    padding: 4px;
+    width: 96%;
+	margin-left: 2%;
+	border:none;
+	border-bottom: 2px solid #808080;
+	padding-bottom: 3px;
+    text-align: left;
+    outline: none;
+    font-weight: bold;
+    font-size: 11pt;
+	font-stretch: condensed;
+}
+
+.collapsible:hover {
+    background-color: #aaa;
+}
+
+.collapsible:before {
+    content: '\25BA';
+    margin-right: 4px;
+}
+
+.active:before {
+    content: "\25BC";
+}
+ -->
+</style>
+</head>
+
+<body>
+	<div class="release-notes">
+		<table class="logo">
+			<tr>
+				<td><div /></td>
+				<td><h1>软件发布注释</h1></td>
+			</tr>
+		</table>
+		<div class="product">i2 Pro (x64)</div>
+		<div class="current">
+
+			<!-- Current Release Begin -->
+			<div class="release">
+				<div class="version">
+					<table>
+						<tr>
+							<td class="revision">1.1.6.0904</td>
+							<td class="date">127月(半天会议)2024</td>
+						</tr>
+					</table>
+				</div>
+				<div class="content">
+				  <h5>新内容:</h5>
+				  <ul>
+					<li>添加:工作表 <i>打印到剪贴板</i> 键盘快捷键 <b>Ctrl+Alt+P</b></li>
+				  </ul>
+				  <h5>已经解决了这一点:</h5>
+				  <ul>
+					<li>固定: 遥测“ retrive” 之后未计算到的数学通道T2服务器。</li>
+					<li>固定:数学 <i>剩余( )</i> 函数为点评价者显示“不正确的参数类型”。</li>
+					<li>固定 : Maths 过滤器 'Low Pass Filter Cutoff'在应用到实时遥测时不正确 。</li>
+					<li>固定 : <i>遥测状态格</i> 构成部分按出乎意料的顺序排序。</li>
+					<li>固定 : <i>时间/距离</i> 在导出实时遥测数据源时未保存“ 注释 ” 。</li>
+					<li>固定: “ 工作区保存” 期间意外退出(因为缺少驱动器) 。</li>
+				  </ul>
+				</div>
+			</div>
+			<!-- Current Release End -->
+
+		</div>
+
+		<div class="optional">
+			<button class="collapsible">系统要求</button>
+			<div class="optional-content">
+				<ul>
+					<li>操作系统:Windows 10或后时.</li>
+					<li>最小屏幕分辨率 :1366x768. (建议:1920x1080或以上)</li>
+					<li>Internet 浏览器11(或更高)</li>
+				</ul>
+			</div>
+
+			<button class="collapsible">页:1</button>
+			<div class="optional-content">
+				<ul>
+					<li>i2 Pro仅支持ECU启用“ Pro Loging” 选项的 ADL文件( A) 。</li>
+					<li>i2 Pro 1.0数学插件和功能不兼容(必须重新编译并针对)1.1).</li>
+					<li>
+						用于接收来自T2服务器,任何活动防火墙可能需要更新,以便:
+						<ul>
+							<li>多播DNS流量(IPv6)UDP端口5353</li>
+							<li>HTTP 外运流量TCP(IPv6) (英语).</li>
+							<li>入境UDP(IPv6) 运输量i2.exe</li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+			<button class="collapsible">修订版历史</button>
+				<div class="optional-content history">
+
+				  <!-- Insert next revision here -->
+				  <div class="release">
+					  <div class="version">
+						  <table>
+							  <tr>
+								  <td class="revision">1.1.6.0895</td>
+								  <td class="date">276月(3个月)2024</td>
+							  </tr>
+						  </table>
+					  </div>
+					  <div class="content">
+						<h5>新内容:</h5>
+						<!--
+						<ul>
+						  <li>Added:</li>
+						</ul>
+						-->
+						<h5>已经解决了这一点:</h5>
+						<ul>
+						  <li>固定:在X,Y通道有不同样本率时,Scliter Plot Linear Regression不匹配Math Linear regressation.</li>
+						</ul>
+					  </div>
+				  </div>
+
+				  <div class="release">
+					<div class="version">
+					  <table>
+						<tr>
+						  <td class="revision">1.1.6.0893</td>
+						  <td class="date">136月(3个月)2024</td>
+						</tr>
+					  </table>
+					</div>
+					<div class="content">
+					  <h5>新内容:</h5>
+					  <!--
+						  <ul>
+							<li>Added:</li>
+						  </ul>
+						  -->
+						  <h5>已经解决了这一点:</h5>
+						  <ul>
+							<li>固定:一些未在 Open Dialog 中显示的 LD文件.</li>
+							<li>固定:导出 aT2通过LD的遥测流i2 API可能没有包括圈。</li>
+						  </ul>
+					</div>
+				  </div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">1.1.6.0887</td>
+								<td class="date">225月(半天会议)2024</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+					  <h5>新内容:</h5>
+					  <ul>
+						<li>已添加 :KeyPass
+						  <p>
+							该 <b>MoTeC KeyPass</b> 特性允许选择性地访问安全 LD文件(.lds)i2.
+						  </p>
+						  <p>
+							开始和所有其他 <b>MoTeC KeyPass</b> 有关询问,请联系 <a href src="mailto:support@motec.com.au">MoTeC支助</a>.
+						  </p>
+						</li>
+						<li>添加: 外推数学选项2D/3D类表格</li>
+						<li>添加: 将数学递归系数输出到范围起始的选项(请参见 Tools\\ options\ 分析)</li>
+						<li>添加: Pacejka Tyre 模式数学回归选项,可选上限/下限</li>
+						<li>已添加 :Excel报告 " 渠道 " 样本出口 </li>
+						<li>已添加 :Excel报告“皮图”组件打印预览导出 </li>
+						<li>添加: 打印单个组件打印的对齐选项</li>
+						<li>添加: 用于叠加比较的通道报表“ QQ” 栏</li>
+						<li>已添加: 通道报告“ Gating” 通道设置</li>
+						<li>添加: 遥测( 自动分割) 导出文件夹设置(见 Tools\ options_% 遥测)</li>
+						<li>添加: 散射主/大调游标斜度并突出显示选项</li>
+						<li>已添加 :i2.launch.exe以在从桌面上发射 LD文件时提供额外的灵活性</li>
+					  </ul>
+					  <h5>已经解决了这一点:</h5>
+					  <ul>
+						<li>固定:法语语言设置未达到预期效果Windows安装</li>
+						<li>固定: 彩虹组件不显示依赖上覆的数学通道</li>
+						<li>固定: 遥测数学函数 <i>`先前的样本()'</i> 返回不一致的值</li>
+						<li>固定: 遥测数学常数单位转换失败</li>
+						<li>固定: 遥测数学无法生成整数类型通道</li>
+						<li>固定: 变换常数时不重新计算遥测数学依赖性</li>
+						<li>固定:未应用遥测别名通道</li>
+						<li>固定:遥测高速率通道性能</li>
+						<li>固定:导出操作中发生遥测自动分割数据损失</li>
+						<li>固定:遥测UTC编码为数据类型的时间样本 <i>双倍</i> 未正确显示</li>
+						<li>固定 :i2如果 i2API 处于活动状态, 偶尔会停机</li>
+						<li>固定: 缺少时间通道的显示格式</li>
+						<li>固定: 分布式回归系数并不总是匹配等效的数学回归系数</li>
+						<li>固定:只打印显示1覆盖选择</li>
+						<li>固定:未居中打印页眉</li>
+						<li>固定 :Excel剪切报告底部的 " 皮克图 "</li>
+						<li>固定 :CSV缺少可选细节时导入失败</li>
+						<li>固定: Bosch 导入失败, 文本( 编号) 值</li>
+						<li>固定: Bosch 进口的部分圈次由出局开始抵消</li>
+						<li>固定: 数学表率设置总是重排为“ 自动 ”</li>
+						<li>固定:注解组件在保存更改时停止响应</li>
+						<li>固定:视频组件回放改进(多镜头视图,时间模式)</li>
+						<li>固定:一些LD文件"整数"通道被作为"Real"处理</li>
+						<li>固定: 状态灯度计与“ 打印到剪贴板”不正确</li>
+						<li>固定:数学“ 过滤器” 函数不支持分数切换频率</li>
+						<li>固定: 数学“ 平滑” 函数可能具有输出偏移(当输入有大浮点范围时)</li>
+						<li>固定:当源通道来自该源通道时, 数学通道偶尔不会重新计算i2 API正在更新</li>
+						<li>固定 :当覆盖可见时, 时间/ 间隔组件“ 背景高亮” 高度减半</li>
+					  </ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">TBA 传统协会</td>
+								<td class="date">TBA 传统协会</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+					  <h5>新内容:</h5>
+					  <ul>
+						<li>添加 : i2API - <i>IMtcData 选择 3: etZoom Time ()</i> 方法。</li>
+						<li>添加: 细节编辑器 - 工具比can使用齿轮可选择输入(<i>驱动</i><b>:</b><i>驱动器</i>)注解.</li>
+						<li>添加: 细节编辑器 - 显示单位更改时自动转换单位. 能够单独指定单位.</li>
+						<li>添加: Tolves\ options\ Analysis\ 组件选项 -在使用手动缩放时对时间/距离 Y 轴应用自动边距.</li>
+						<li>添加: 数学函数 :
+						  <ul>
+							<li><b>运行时间(_T)</b> - 外出时间(秒)</li>
+							<li><b>运行时间( T)<span style="color:orange;">"外传:拉普斯".</span>)</b> - 跑步时间(秒)</li>
+						  </ul>
+						</li>
+						<li>添加: 字体方案设置：
+						  <ul>
+							<li>数据视图 [F8]</li>
+							<li>值视图 [V]</li>
+						  </ul>
+						</li>
+						<li>添加: 音轨位置组件“ 显示部分颜色” 设置  </li>
+						<li>添加: 音轨编辑器“ Generate 默认段落... ” 最小直径/ 回合长度设置 。</li>
+					  </ul>
+					  <h5>已经解决了这一点:</h5>
+					  <ul>
+						<li>固定:Python i2API样本.</li>
+						<li>固定:在转换时取消点击时,导入数据偶尔会挂起.</li>
+						<li>固定:导入数据"Search Subfolder's"后未找到所有输入文件.</li>
+						<li>固定: 导入数据“ 解析” 单元失败 。</li>
+						<li>固定:在更新“校正的距离”通道时,使用基于范围的函数的数学表达式不会重新计算。</li>
+						<li>固定:视频组件“ Camera View” 设置过于复杂 。</li>
+						<li>固定:当通道双击时,值视图[V]会重排其滚动位置.</li>
+					  </ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+					  <table>
+						<tr>
+						  <td class="revision">1.1.5.0085</td>
+						  <td class="date">162月(半天会议)2022</td>
+						</tr>
+					  </table>
+					</div>
+					<div class="content">
+					  <h5>已经解决了这一点:</h5>
+					  <ul>
+						<li>固定:数学常数不能在非英语语言中编辑.</li>
+						<li>固定:浮点数不按当前语言偏好显示.</li>
+						<li>固定:Channel Alias设置后崩溃导致自我引用.</li>
+						<li>固定: 添加新内容时发生崩溃Excel报曰.</li>
+						<li>固定: 通道报告图表在设置到“ 输出” 模式时不显示全宽 。</li>
+						<li>固定:工作区从备份恢复可能导致额外工作簿被加载.</li>
+						<li>固定: 允许 Dash 管理器 RTCUTC时间的通道将选择在时钟计数器中.</li>
+						<li>固定:工作表标签水平范围太宽。</li>
+					  </ul>
+					</div>
+				  </div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">1.1.5.0053</td>
+								<td class="date">04十一月(半天)2021</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+					  <h5>新内容:</h5>
+					  <ul>
+						<li>添加: 外部命令后ECU/ Dash 日志卸载(参见“ Tools + options + 分析” ).</li>
+						<li>添加: 电路信任的 Laps% setting (参见“ Tools ” 选项 ) 。</li>
+						<li>添加:数学搜索和缩小所有数学来源.</li>
+						<li>添加:数学拖放重排项目.</li>
+						<li>添加: 数学表达式对话框应用按钮.</li>
+						<li>添加:数学表达式对话框在通道选择列表中显示字符串细节.</li>
+						<li>添加:数学常数“快速编辑”视图。</li>
+						<li>添加:允许打印多个工作表(通过打印预览).</li>
+						<li>添加:用于方向/头部可视化(如风向)的Copass Gauge</li>
+						<li>添加:通道报告 - 双击分钟(或最大)单元格,将主游标移动到该数据点.</li>
+						<li>添加: 时间/ 间隔 - 以“ 每日时间” 显示UTC时间通道。</li>
+						<li>添加: 时间/ 间隔 - “背景高亮” 设置 。</li>
+						<li>添加: 散点图 - “ Data 密度” 彩色插值曲线设置 。</li>
+						<li>已添加 :GPS轨迹 - “ Wind heading” 设置 。</li>
+						<li>添加: 通道拖放现在支持多个项目 。</li>
+						<li>已添加 :M1引擎工作区模板.</li>
+						<li>添加:i2API - IMtcChannel4::ChannelType属性以区分数学/登录通道.</li>
+					  </ul>
+					  <h5>已经解决了这一点:</h5>
+					  <ul>
+						<li>固定:当间接依赖发生变化时,数学通道计算并不总是更新.</li>
+						<li>固定:没有应用数学通道名称更改(只应用大小写).</li>
+						<li>固定:数学表达式语法突出和括号/括号匹配.</li>
+						<li>固定: 打开无效的 LD文件时发生崩溃GPS数据。</li>
+						<li>固定:X 轴间平均宽度设定为0.</li>
+						<li>固定:视频播放和帧踩踏.</li>
+					  </ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">1.1.4.0689</td>
+								<td class="date">102月(半天会议)2021</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+					<h5>新内容:</h5>
+					<ul>
+						<li>已添加 : <i>通道位元</i> 组件。</li>
+						<li>已添加 :2D 数学表从设置表。</li>
+						<li>已添加 : <i>FFT组件</i> 频率反应函数(FRF)估计数。</li>
+						<li>添加: 数学函数 <i>is_finite</i> 返回基于输入值为有限值的真/假。</li>
+						<li>添加:通道别名导入/输出.</li>
+						<li>添加: 启动时恢复覆盖选择(当启用前一个数据时) 。</li>
+						<li>已添加 :UTC时间通道转换从GPS日期/时间和相应的 <i>时钟高盖</i> 用于显示。</li>
+					</ul>
+					<h5>已经解决了这一点:</h5>
+					<ul>
+					  <li>固定: Modal 对话框有时出现在错误的显示器上.</li>
+					  <li>固定: 通道编辑器对话框有时会在关闭时崩溃 。</li>
+					  <li>固定: 指定无效后 COM 自动化崩溃 <i>数据矩阵</i>.</li>
+					  <li>固定:COM自动化数据导出时,即使应用程序不可见,也会显示一个对话框.</li>
+					  <li>固定 : <i>散点图</i> 组件复制/粘贴有时会导致崩溃。</li>
+					  <li>固定 : <i>散点图</i> 密度 bin 计数设置未验证。</li>
+					  <li>固定 : <i>混合地图</i> 组件属性对话框对小屏幕太大</li>
+					  <li>固定 : <i>时间报告</i> 显示太多小数位数的秒。现在限制为3.</li>
+					  <li>固定: 参考圈生成有时会失败.</li>
+					  <li>固定 : <i>通道报告</i> ctrl+left点击意外调整行为大小的结果 。</li>
+					  <li>固定 : <i>通道报告</i> 图表偶尔会使网格不正确。</li>
+					  <li>固定 : <i>通道报告</i> 图表标签 Y 轴错误。</li>
+					  <li>固定 : <i>种族控制</i> 每个科显示全课程旗。</li>
+					</ul>
+				</div>
+
+				<div class="release">
+				  <div class="version">
+					<table>
+					  <tr>
+						<td class="revision">1.1.4.0454</td>
+						<td class="date">182月(半天会议)2019</td>
+					  </tr>
+					</table>
+				  </div>
+				  <div class="content">
+					<h5>新内容:</h5>
+					<ul>
+					  <li>已添加 :i2 API彼菩萨譬喻.</li>
+					  <li>添加: 拖动配置文件 <b>工具QQRun 编辑器...</b> <i>删除运行</i> 按钮已添加。</li>
+					  <li>添加:麦克拉伦·阿特拉斯ASCII数据进口商(需要激活)。</li>
+					  <li>添加:为叠加目的,可选择导出一个重复的轮圈。</li>
+					  <li>添加:自动根据通道条件分割一个遥测流.</li>
+					  <li>添加:现在报告图表绘制了多个数据源, 而不是只绘制主要选择 。</li>
+					  <li>已添加 :Excel报告可选择支持压缩头。</li>
+					</ul>
+					<h5>已经解决了这一点:</h5>
+					<ul>
+					  <li>固定: 散点 Plot 中间平均舍入误差 。</li>
+					  <li>固定: 通道状态对话框未正确显示映射的单位 。</li>
+					  <li>固定:从工具栏中选择颜色方案,选择默认的白色方案。</li>
+					  <li>固定: 输入重复的数学计数值无声失败 。</li>
+					  <li>固定:输入不正确的密码可能导致遥测安全设置被覆盖.</li>
+					  <li>固定: 纠正后的速度夹总是显示在km/h.</li>
+					  <li>固定:不同单位的重叠通道处理不当.</li>
+					</ul>
+				  </div>
+				</div>
+
+				<div class="release">
+				  <div class="version">
+					<table>
+					  <tr>
+						<td class="revision">1.4.0.0421</td>
+						<td class="date">01十一月(半天)2018</td>
+					  </tr>
+					</table>
+				  </div>
+				  <div class="content">
+				    <!--
+						<h5>NEW IN THIS RELEASE:</h5>
+						<ul>
+						  <li>Added: </li>
+						</ul>
+						-->
+						<h5>已经解决了这一点:</h5>
+						<ul>
+						  <li>固定: Sclockter Plot 不允许选择与隐藏的通道传说重叠的数据点.</li>
+						  <li>固定: 散点图 <i>打印到剪贴板</i> 错误地抵消了间隔平均趋势线。</li>
+						  <li>固定:当显示通道对接窗口时, 数学对话框更新很慢 。</li>
+						  <li>固定: 出口时可能发生坠机事故.</li>
+						  <li>固定: 接收数学配置的遥测数据时可能崩溃 。</li>
+						  <li>固定:当应用循环通道别名设置时可能崩溃 。</li>
+						  <li>固定: 使用 COM 单个实例应用程序时可能崩溃 。</li>
+						  <li>固定:没有显示音轨报告注释 。</li>
+						  <li>固定:遥测通道不支持通过上下文菜单进行缩放/抵销或过滤.</li>
+						</ul>
+				  </div>
+				</div>
+
+				<div class="release">
+				  <div class="version">
+					<table>
+					  <tr>
+						<td class="revision">1.1.4.0357</td>
+						<td class="date">88月(半天)2018</td>
+					  </tr>
+					</table>
+				  </div>
+				  <div class="content">
+					<h5>新内容:</h5>
+					<ul>
+					  <li>已添加 :2D/3D 数学表定义can现在可视化。</li>
+					  <li>添加:回归数学.</li>
+					  <li>添加:数学常数现在支持注释.</li>
+					  <li>添加:数学表达式can与用户定义的计数类型相关联。</li>
+					  <li>添加:数据选择设置从上一个会话恢复.</li>
+					  <li>添加:通道报告图表.</li>
+					  <li>添加:基于音轨的视图现在支持缩放.</li>
+					  <li>添加:高盖斯can可选地与单独的提醒连接( N)<b>"闪电"</b> (在活动时)。</li>
+					  <li>加:加速报告副本/打印到Excel现在包括所有射程。</li>
+					  <li>已添加 :Excel报告生成系统现在支持移植表格。</li>
+					  <li>已添加 :Excel报告生成系统现在支持一个选项,仅在目标工作簿活动时进行自动更新。</li>
+					  <li>添加:多监视器支持.</li>
+					  <li>添加: 散点图现在显示基于x轴本宽度的平均值度量.</li>
+					  <li>添加: 散点图现在支持基于通道的绘图大小 。</li>
+					  <li>添加:文件打开对话框中用户定义的文件夹快捷键 。</li>
+					  <li>添加: 切换 Lap 伸缩计算的工具栏按钮( T)<i>电路配置文件</i> (仅限).</li>
+					  <li>添加: 选择颜色方案的工具栏按钮(必须启用从工具的\\ options\ \ 颜色) 。</li>
+					  <li>添加: 数据窗口现在有一个 Lap Number 过滤器来帮助缩小视图中显示的圈(<i>电路配置文件</i> (仅限).</li>
+					  <li>添加:时间/距离图现在支持基于遥测数据的可选的痕量样式设置.</li>
+					  <li>添加: Lap 编辑器GPS信标选择现在列出“ Dash 管理器地点文件”(如果 <i>Dash 管理器</i> 已安装).</li>
+					  <li>添加: 设置工作表文件名称细节设置( 默认为“ 车辆 Id ”) 。</li>
+					  <li>添加:从上下文菜单复制工作表。</li>
+					  <li>添加: 添加 <i>差值</i> 通道报告的统计数据(最大值- 分钟值) 。</li>
+					  <li>添加:用于时间/距离图的游标模式上的自动中心.</li>
+					  <li>添加:Rally profile的基本信标支持.</li>
+					  <li>添加:现在滚动的值窗口在背景中排队数学计算,以避免UI挂起.</li>
+					  <li>添加: 退出时快速保存遥测数据(如果连接) 。</li>
+					  <li>添加: 编辑别名</li>
+					  <li>添加:纠正速度计算现在允许夹击.</li>
+					  <li>添加:赛车控制车辆位置及轨迹状态可视化.</li>
+					  <li>添加:注解组件。</li>
+					</ul>
+					<h5>已经解决了这一点:</h5>
+					<ul>
+					  <li>固定 :Google Earth导出失败的引擎/ Drag 工作区配置 。</li>
+					  <li>固定 :Google Earth输出不导出叠加.</li>
+					  <li>固定: 将比例尺/ 抵销应用到一个通道, 导致 DPS 恢复到2.</li>
+					  <li>固定:鼠标轮子在遥测暂停时放大不工作.</li>
+					  <li>固定:在数据发生分裂或元变化后,遥测圈编号不正确.</li>
+					  <li>固定: 跨越一个小时边界分割数据文件后无效的日期/时间 。</li>
+					  <li>固定: 使用数学时可能崩溃 <i>位xor ()</i> 函数。</li>
+					  <li>固定: 通道报告卷轴在选择新圈时会抵消重排 。</li>
+					  <li>固定:通道绘图不应用于遥测数据.</li>
+					  <li>固定: 工作表重命名失败 。</li>
+					  <li>固定:UI一致性/改进.</li>
+					  <li>固定 :对无效的数学通道绑定的别名应该选择另一个通道 。</li>
+					</ul>
+				  </div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.2.0808</td>
+								<td class="date">248月(半天)2017</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<!--
+								<h5>NEW IN THIS RELEASE:</h5>
+								<ul>
+								</ul>
+						-->
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:在保存操作后,手动信标标记时间会改变.</li>
+							<li>固定: 通道报表导出(到Excel),对于非常大的数据集来说需要很长时间.</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.2.0795</td>
+								<td class="date">118月(半天)2017</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<!--
+									<h5>NEW IN THIS RELEASE:</h5>
+									<ul>
+									  <li>Added: </li>
+									</ul>
+						-->
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: 引用 Lap 生成在一些登录数据上失败 。</li>
+							<li>固定 : 活动数据集删除时, 范围密钥视图会消失 。</li>
+							<li>固定: 可能的BSOD 打开Windows 10显示旋转时GPS音轨背景图像 。</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.2.0772</td>
+								<td class="date">086月(3个月)2017</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>添加:基于 Lap <i>通道报告</i> 用于所有有生命的遥测源。</li>
+							<li>添加: 开始选项i2输入 <i>遥测视图</i> 模式。</li>
+							<li>添加: 平滑选项GPS基于音轨的 <i>生成音轨</i> 对话框 。</li>
+							<li>添加:日语翻译(参见 HelpQanguage) .</li>
+							<li>添加: Bosch 数据ASCII数据导入器(请参见 File_% 导入数据)</li>
+							<li>添加: 选择将提醒与状态灯连接(当活动时闪烁) 。</li>
+						</ul>
+
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定 :GPS轨道线被划得太靠近组件边缘。</li>
+							<li>固定 :GPS时间对齐按钮只当时间/ 间隔组件被聚焦时才可用。 按钮移动到顶端(一般) 工具栏 。</li>
+							<li>固定: 通道报告可能导致空白单元格, 用于启动/结束无效的弹夹值。 添加 a5第二届 <i>探测器</i> 搜索有效开始/结束的页值时的时间。</li>
+							<li>固定:接收遥测后在退出时偶尔发生碰撞.</li>
+							<li>固定:当一个重复的通道在Track Report 注释中配置时, 退出时偶尔发生崩溃 。</li>
+							<li>固定: 自动生成时偶尔发生崩溃GPS基于音轨的段落。</li>
+							<li>固定:从更新版本的远程测量中接收到远程测量时可能发生崩溃t2.</li>
+							<li>固定:音轨部分删除并不总是更新UI.</li>
+							<li>固定: 编辑细节 <i>运行编辑器</i> 不显示自定义细节。</li>
+							<li>固定:一些数字细节不会在数学表达式编辑器中作为通道出现.</li>
+							<li>固定:导出时缺失的编号M1登录数据。</li>
+							<li>固定:分解器偶尔会以不正确的大小开始.</li>
+							<li>固定:当多个文件被装入时, 本地文件数学可能无法运行 。</li>
+							<li>固定:通过时间/距离通道上下文菜单应用比例尺/抵销或过滤器,将通道 DPS 重新设置为2.</li>
+							<li>固定:当游标位于所选的圈外时按'w',不会在圈内重置游标.</li>
+							<li>固定: 时间/距离图不能正确渲染大( 超标) 标本 。</li>
+							<li>固定:在所有通道通过属性页删除后,时间/距离图不正确渲染.</li>
+							<li>固定 : 时间/ 距离图在时间和距离之间转动时可能无法正确恢复缩放( D)F9) 缺少校正距离时的模式。</li>
+							<li>固定: 彩虹音轨后不显示颜色GPS锁门。</li>
+							<li>固定: 控制面板互联网代理设置没有被使用 。</li>
+							<li>固定: 遥测 DDE 设置在拆分操作后丢失.</li>
+							<li>固定: 数学表达式 <b>"奥托"</b> 费率计算限额经更新后,支持费率大于1Khz.</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.2.0669</td>
+								<td class="date">09十一月(半天)2016</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>添加:在文件浏览器中的 . ld文件上双击,现在打开i2.</li>
+							<li>添加:数学项目注释.</li>
+							<li>添加:基于音轨的组件can显示为 <i>背景资料</i> 允许将其他组件置于顶端。</li>
+							<li>添加: 数据窗口工具栏按钮应用过滤器在所有开放数据源中.</li>
+							<li>添加:加速报告部分。</li>
+							<li>添加: 日志文件现在打开, 允许输入路径 。</li>
+							<li>添加: 隐藏/显示设备事件( S)Shift+E)在时间/距离图中的选项。</li>
+							<li>添加:法语译名(见Help ⁇ Language).</li>
+							<li>添加: 清除所有覆盖选择( E)Shift+F4).</li>
+						</ul>
+
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:时间/距离图事件标记干扰主/大调游标定位(通过鼠标).</li>
+							<li>固定: 时间/ 距离图通道属性在复选框上进行命中测试会导致不正确的行切换.</li>
+							<li>固定: 报告标题中使用的不正确的方案颜色 。</li>
+							<li>固定: 轨迹区段最小距离缩小到10m.</li>
+							<li>固定:可能崩溃计算数学表达式.</li>
+							<li>固定: 可能生成崩溃通道报告 。</li>
+							<li>固定: 可能发生崩溃 拖动时间/距离偏移轴 。</li>
+							<li>固定: 接收遥测时可能发生坠机.</li>
+							<li>固定: 可能的崩溃导出CSV报告,包括: <b>%</b> 通道名称中的字符。</li>
+							<li>固定:数学常数查询忽略了源启用条件.</li>
+							<li>固定: 复制/ 粘贴后数学常数名称无效 。</li>
+							<li>固定:本地数学的数学搜索顺序.</li>
+							<li>固定:数学位解码函数输出在状态组件中不可见.</li>
+							<li>固定:数学插件安装因权限故障.</li>
+							<li>固定 :在依赖的“ 日志文件数学” 项的启用状态被切换后, 数学计算没有更新 。</li>
+							<li>固定 :Google Maps API关键支持。</li>
+							<li>固定 :GPS音轨生成现在增加了一个额外的点来改进起始/完成对齐.</li>
+							<li>固定:接收多个遥测"离散"通道可能导致轨迹图游标跳跃.</li>
+							<li>固定: 多个Excel同一工作表生成的通道报告不正确更新.</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.2.0542</td>
+								<td class="date">285月(半天会议)2016</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>添加:数学文件现在支持基于"可实现"条件的每个数据源细节.</li>
+							<li>添加: 时间/间隔 <i>Control+Shift+C</i> 复制主游标位置上所有已配置的通道值。</li>
+							<li>已添加 : <b>关闭所有文件</b> 允许在文件类型组合打开时选择性关闭已登录/遥测数据文件.</li>
+							<li>已添加 :GPS音轨宽度属性。</li>
+							<li>添加:下一个/上一个插值方法2D/3D数学表.</li>
+							<li>添加: 应用添加到灯塔偏移对话框的按钮 。</li>
+							<li>添加到“ 车辆编号” 细节到 Open Log文件对话框(作为可选的列和快速过滤器) 。</li>
+							<li>添加到 : “ Venue Category ” 详细信息, 既包括开放日志文件对话框(作为可选的列和快速过滤器) , 也包括细节编辑对话框 。</li>
+						</ul>
+
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: 单位下拉剪辑显示文本 。</li>
+							<li>固定: 视图设备配置失败ECU数据。</li>
+							<li>固定: 单元文件安装失败 。</li>
+							<li>固定: 通道报告 <b>在边界内插入</b> 未对所有选择启用 。</li>
+							<li>固定: Maths文件导入/导出时默认为&lt; MyDocuments&gt; 。MoTeC\i2.</li>
+							<li>固定: 编辑一个数学表的结果,它被移动到列表的底部 。</li>
+							<li>固定:在单元选择组合框中显示的瞬态单位.</li>
+							<li>固定:停靠窗口徘徊时间缩短,以加速飞出行动.</li>
+							<li>固定:改进栏头上下编辑.</li>
+							<li>固定:现在显示工作区数学文件的排序 。</li>
+							<li>固定: 本地数学检查状态没有被正确设置 。</li>
+							<li>固定 :2D/3D数学表编辑改进.</li>
+							<li>固定:不总是应用瞬态数学滤镜(Timmerary Math source).</li>
+							<li>固定: 丢失单元文件时启动时可能发生崩溃 。</li>
+							<li>固定: 导入数据失败, 原因是跟踪白空 。</li>
+							<li>固定:导入数据将短评细节复制到长评中.</li>
+							<li>固定: 导入数据设置未保存 。</li>
+							<li>固定:导入数据未知单位扫描总是空的.</li>
+							<li>固定:当数学源被禁用时,数学常数仍然在使用中.</li>
+							<li>固定:Track Vision 数据文件生成.</li>
+							<li>固定:导出数据can原因i2对大型数据集来说是无反应的。</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.2.0472</td>
+								<td class="date">223月(半天会议)2016</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>
+								已添加 :64bit 本地应用程序。<br />
+								<b style="color:red;">说明:</b> 您可能需要重新编译并部署数学插件,以匹配目标CPU架构.
+							</li>
+							<li>添加:预处理大型LD文件和缓存结果,用于改进运行时间性能.</li>
+							<li>
+								添加: 选项将值窗口中的单位列内嵌以保存水平空格<br />
+								<b>说明:</b> 您可能需要重启i2将数值窗口大小调整到较小的大小
+							</li>
+						</ul>
+
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:基于遥测的报告限制当前工作时 <i>包含未信任</i> 选项未选中。</li>
+							<li>固定:定期Excel报告生成偶尔失败。</li>
+							<li>固定:时间/距离滚动条在调整操作后抵消重置.</li>
+							<li>固定 :GPS未显示重叠页的标题指示器 。</li>
+							<li>固定:遥测偶尔会处理坏包(因为信头腐败).</li>
+							<li>固定: 检查更新在线改进.</li>
+							<li>固定:杂项小错误修正和性能改进.</li>
+							<li>固定:COM"Type库"注册.</li>
+							<li>固定: COM IMtcQueryAPI 与MATLAB数组。</li>
+							<li>固定: COM <i>应用程序单</i> 调用 ElectionData () 时发生实例失败 。</li>
+							<li>固定: 设置工作表Excel文件现在必须有一个 <b>.xlsm 数据</b> (宏观带动)延伸.</li>
+							<li>固定 : <i>数据导出</i> 源通道选项现在仅在从 Time/Distance 图表导出时可见 。</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.1.0363</td>
+								<td class="date">04十一月(半天)2015</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>添加: 工作表拆分器( E)control + click/drag to split Workingskets). (原始内容存档于2019-09-30).</li>
+							<li>添加: 用户定义 <b>数据集</b> (数据编辑数据集. )</li>
+							<li>添加:遥测状态网格组件(每个配置的遥测源提供通道状态灯).</li>
+							<li>添加: 遥测轨道位置组件现在使用 <i>车辆编号</i> 用于区分游标的详情。</li>
+							<li>添加:遥测GPS现在使用的音轨组件 <i>车辆编号</i> 用于区分游标的详情。</li>
+							<li>添加: 将数据密钥插入每个工作表的遥测视图模式(ViewXtoggle遥测视图).</li>
+							<li>添加:工作区 <b>另存为...</b></li>
+							<li>添加: 驱动程序细节can现在在拆分 LD文件时更新。</li>
+							<li>添加:关闭整个数学源的能力.</li>
+							<li>添加:可以关闭单个别名项目.</li>
+							<li>已添加 :M1诊断渠道can现在显示在时间/时间错误视图中。</li>
+							<li>已添加 :Ctrl+Click多选择组件移动/修改大小。</li>
+							<li>已添加 : <b>设备类型</b> 财务报告和已审计财务报表 <b>序列号</b> 文件打开对话框中的数据库过滤器。</li>
+							<li>添加: 通道报告选项, 将结果限制在“ n” Laps(当报告实时遥测时) 。</li>
+							<li>添加:状态光度计现在支持动态字体缩放.</li>
+						</ul>
+
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:M8信标支持.</li>
+							<li>固定:警报 <i>跳转到</i> 特性现在在远程测量暂停时起作用。</li>
+							<li>固定:非电路配置图中缺少提醒视图 。</li>
+							<li>固定:当服务器元数据发生变化时,遥测对话框服务器状态不会更新.</li>
+							<li>固定: 遥测对话框服务器显示已排序 。</li>
+							<li>固定:当一个遥测服务器元数据改变时, 避免主圈选择变化 。</li>
+							<li>固定:当距离单位改变时, 音轨部分编辑不正确 。</li>
+							<li>固定 : <i>显示视频同步点</i> 选项现在为每个时间/时间图(从“工具”中删除)。</li>
+							<li>固定: 分拆数据文件时, 手动插入的信标不正确导出 。</li>
+							<li>固定:从时间/距离图编辑一个通道过滤器时可能崩溃 。</li>
+							<li>固定: 点击时可能发生崩溃FFT带有上下文的图表。</li>
+							<li>固定:遥测数据收到无效的遥测数据后偶尔会关闭.</li>
+							<li>固定: 遥测组并不总是在数据窗口的顶部显示.</li>
+							<li>固定:遥测跟踪图传说的能见度与属性设置不匹配.</li>
+							<li>固定: 空字符串细节没有从 LDX 读取 。</li>
+							<li>固定 : <i>显示叠加数据</i> 选项在视频组件中总是禁用。</li>
+							<li>固定 : <i>新建文件夹...</i> 外壳上下文菜单选项 <i>打开日志文件</i> 对话什么也做不了</li>
+							<li>固定:可能腐败XML保存时的文件。</li>
+							<li>固定: 通道报告 <i>"最后的瓦尔"</i> 计算缺失的最后一个样本值。</li>
+							<li>固定:通道报告偶尔无法生成数学插件通道的结果.</li>
+							<li>固定:主范围被冲抵时不显示说明。</li>
+							<li>固定:当遥测暂停时,大度游标不起作用.</li>
+							<li>固定:外部数学插件结果可能缺少最后一个样本.</li>
+							<li>
+								固定:数学整数除法(理性数)不会促进到浮点.<br />
+								(说明:你)can现在使用 <i>内置( I)</i> 函数以明确返回整数结果。
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.0.0896</td>
+								<td class="date">046月(3个月)2015</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>添加:将工作区导出为归档的能力。</li>
+							<li>添加:遥测安全对话框现在可以重塑.</li>
+							<li>添加:遥测源现在以紧凑的形式显示(车号和驱动器).</li>
+							<li>添加:兰金单位(TT#)3788).</li>
+						</ul>
+
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:出口时可能悬挂/撞车.</li>
+							<li>固定: 搜索最近安装的版本M1检索已登录数据或查看时的提示ECU调伏.</li>
+							<li>固定: 轨道文件重命名时内存泄漏.</li>
+							<li>固定:退出时清除数学/遥测数据缓存.</li>
+							<li>固定: 装入大小大于 LD文件失败2GB包含视频同步信息.</li>
+							<li>固定:在重新连接遥测输入时可能发生内存泄漏.</li>
+							<li>固定:从用户指定文件夹自动加载不工作 。</li>
+							<li>固定: 装入/保存遥测证书不符合t2服务器行为.</li>
+							<li>固定: 单击时重划窗口时慢值 <i>确定</i> 从属性对话框。</li>
+							<li>固定: Data Key 遥测选择渲染与 Data Window 不一致.</li>
+							<li>固定: 时间/ 距离图闪烁器在时间/ 间隔模式之间移动遥测源时。</li>
+							<li>固定:当一个遥测源收到信标时,主选择偶尔会跳转到之前的选择.</li>
+							<li>固定: 数据导入过程中未加载的单位映射( TT#)3795).</li>
+							<li>固定: 数学对话框中错误消息的格式不正确( TT#)3810).</li>
+							<li>固定:在函数调用中使用整数数学常数导致语法错误( TT#)3816).</li>
+							<li>固定: 手动插入的信标不正确导出于 LDX文件( TT#)3825).</li>
+							<li>固定: 通道窗口树扩展/ collapse 状态在数据源选择更改中未保持( TT#)3797).</li>
+							<li>固定:零相数学滤波器回归.</li>
+							<li>固定:在设备动力循环导致无线电重置后,遥测可能停止更新.</li>
+							<li>固定 :Excel报告现在接受*.xlsx在浏览对话框中。</li>
+							<li>固定:通道单元覆盖一些通道没有正确应用.</li>
+							<li>固定: 报告属性不检查项目切换错误项目 。</li>
+							<li>固定: 视频数据库从上一个视频搜索文件夹中错误地关闭 。</li>
+							<li>固定: 遥测设置不应在WindowsXP (英语).</li>
+							<li>固定: 接收多个遥测流时可能发生崩溃.</li>
+							<li>固定:当轨距计算结果为无限时可能悬挂.</li>
+							<li>固定: 数据窗口覆盖选择/取消选择并不总是生效(对于遥测流).</li>
+							<li>固定: 列出COM容器时可能发生崩溃.</li>
+							<li>固定 : <i>动画时减少 CPU 使用量</i> 设置没有被保存 。</li>
+							<li>固定:避免将主选择强制用于遥测项目。</li>
+							<li>固定:打印工作表不使用完整页面范围.</li>
+							<li>固定: 正在使用的数学常数被删除时崩溃( TT#)3792).</li>
+							<li>固定: 添加空通道列表组件时崩溃( TT#)3785).</li>
+							<li>固定: 使用时发生崩溃 <i>位码( )</i> 数学函数( TT#3784).</li>
+							<li>固定 :GPS轨道地图背景在使用时被抵消Google maps(TT# ) (转写:3782).</li>
+							<li>固定: 提示文件夹何时 <i>下载</i> 软件更新( TT# )3793).</li>
+							<li>固定: 并不总是在重新连接时T2输入流丢失</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.0.0802</td>
+								<td class="date">1512月 (中文(简体) ).2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<!--
+									<h5>NEW IN THIS RELEASE:</h5>
+									<ul>
+									</ul>
+						-->
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: LD文件标记为临时文件 <b>'T'</b> 属性在 Open Dialog (TT#) 中不可见3725).</li>
+							<li>固定:在 LDX文件内定义的数学常数在评价表达式时没有找到( TT#)3747).</li>
+							<li>固定: 纠正了速度和距离设置, 但没有为 Drag 配置文件正确保存( TT#)3748).</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.0.0794</td>
+								<td class="date">27十一月(半天)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<!--
+									<h5>NEW IN THIS RELEASE:</h5>
+									<ul>
+									</ul>
+						-->
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: Crash 读取一个格式错误的 LDX文件 。</li>
+							<li>固定: 差异_时间/变位_dist 数学函数不与多个叠加数据选择配合工作.</li>
+							<li>固定:当上游配置改变时,维持活遥测的数据选择.</li>
+							<li>固定:不显示所有可用音轨的遥测轨道选择 。</li>
+							<li>固定:数据库索引处理不正确一些文件.</li>
+							<li>固定:使用不正确的产品标识符检查软件更新.</li>
+							<li>固定:在 Open Log文件对话框中恢复最快/总圈列 。</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.0.0792</td>
+								<td class="date">13十一月(半天)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>新建: C127/C187 Dash 新增支持</li>
+						</ul>
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: 使用GPS“ Lap 生成器”结果无变化</li>
+							<li>固定: 拖动时间/ 偏移轴时会消失( TT# )3728)</li>
+							<li>固定 :Google Earth导出精度损失( TT#)3734)</li>
+							<li>固定: 数学函数迁移对大小写敏感( TT# )3735)</li>
+							<li>固定:工作区迁移后崩溃1.0(TT# ) (转写:3736)</li>
+							<li>固定: 赛车CSV进口商 (TT#)3740)</li>
+							<li>固定:如果选中了日志速度通道( TT#) , 校正距离没有计算3741)</li>
+							<li>固定 :2D/3D 数学表移失颜色/ dps 设置</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.1.0.0768</td>
+								<td class="date">2810月(半天会议)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>新建: 用户定义的工作表密钥绑定</li>
+							<li>新建: 添加了 WebView 组件( 仅遥测)</li>
+							<li>新建: 添加图片组件</li>
+							<li>新建 : <i>检查软件更新</i> 能力</li>
+							<li>新的:改进内存管理(大日志文件)</li>
+							<li>新的:数学表现的改善(多核心)</li>
+							<li>新的:改进渲染性能(多核心)</li>
+							<li>新建:实时数学能力</li>
+							<li>新建:实时遥测显示能力(要求) <b>T2服务器</b>)</li>
+							<li>新设:报告can配置以排除叠加</li>
+							<li>新建: 工具QQGeneralQQSearch 选项以使用一个 <i>松开</i> 搜索通道时的名称匹配( TT)3548)</li>
+							<li>新建: 缩放 Sclockter 绘图的支持( TT)3096,3540,3636)</li>
+							<li>新建: LD文件索引( 输入数据库) 以在“ 打开文件” 对话框中快速搜索</li>
+							<li>新建: 数据中长注释的工具提示windows(TT ) (韩语)3642,3649)</li>
+							<li>新建: 添加了运行中的分钟/ 最大数学函数( TT)3402)</li>
+							<li>新建: 配置通道报告时多选择操作( TT)3148)</li>
+							<li>新建: 添加工作区选项以控制数学精度 : <i>单人</i> - 需要更少的记忆, <i>双倍</i> - 需要更多的记忆</li>
+							<li>新建:已添加 <i>前一个_ sample (.)</i> 点评价器的数学函数</li>
+							<li>新建: 新增基于公/私密密钥的解密T2遥测数据</li>
+						</ul>
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:长通道名称(&gt;32字符)在装入 LD文件( TT#) 时被切换3727)</li>
+							<li>固定:M800ECU错误分组16更新比特通道</li>
+							<li>固定:通过双击插入一个通道, 覆盖数学表达式对话框中的括号( TT)3701)</li>
+							<li>固定 :ECU分组通道显示错误( TT)3702)</li>
+							<li>固定 :ECU错误 分组通道不以正确名称导出( TT)3703)</li>
+							<li>固定: 数学通道的剪切/盘点结果为不同名称( TT)3710)</li>
+							<li>固定:来自其他组的数学常数未解( TT)3711)</li>
+							<li>固定:在通道列表中使用逻辑( 大小写不敏感) 排序</li>
+							<li>固定: 通道报告“ 统计” 顺序在插入后会改变( TT3715)</li>
+							<li>固定:自定义小数分隔符不起作用( TT3719) 的语言</li>
+							<li>固定: 崩溃Windows 8打开 Homegroup 文件夹时 (TT)3687)</li>
+							<li>固定:改进FFT计算(与MATLAB)</li>
+							<li>固定: 颜色图例上缺少上下文菜单, 用于向上/ 向下散开</li>
+							<li>固定: 打开工作区的命令行(-w&lt;workspace&gt;)和日志文件(-l&lt;logfile&gt;)</li>
+							<li>固定: 数学常数的复制/盘点( TT)3691)</li>
+							<li>固定:当数学通道阴影到一个已登录的通道时, 数学依赖性不更新</li>
+							<li>固定: 导入i2 1.0数学不再需要强迫一个明确的布尔表达式了 <i>选择</i> 函数</li>
+							<li>固定: COM 自动化现在允许导出编码的灯塔</li>
+							<li>固定: 设置工作表处理中有时会出现stale 值,直到文件保存为止</li>
+							<li>固定: 提高文件打开对话框中的文件细节可见度</li>
+							<li>固定 :CSV进口/出口圈(TT)3665)</li>
+							<li>固定: 文本编辑失败, 无法在语言变化后处理小数( TT)3669)</li>
+							<li>固定: Gauges 持有最后的遥测实时值( TT)3672)</li>
+							<li>固定: 无法基于距离( TT) 的直肠链接3650)</li>
+							<li>固定 :stat_ 函数对活数据不起作用( TT)3400,3593)</li>
+							<li>固定: DDE 输出名称每次上传新配置( TT)3424)</li>
+							<li>固定: 范围_ 变化数学函数对活数据无效( TT)3592)</li>
+							<li>固定:表格对活数据不起作用(TT)3594)</li>
+							<li>固定: 拖动工作区 -1无法看见的第二个边距( TT)3596)</li>
+							<li>固定:在“ 打开文件” 数据库/ 探索者视图中可见的拉普时间( TT)3604,3658)</li>
+							<li>固定:在“ 打开文件” 数据库/ 探索者视图( TT) 中可见文件名3605)</li>
+							<li>固定:在“ 打开文件” (TT) 中排序方向箭头不正确3607)</li>
+							<li>固定: 打开多个日志文件不正确( TT)3609,3643)</li>
+							<li>固定:没有可视提示退出全屏幕模式( TT)3610)</li>
+							<li>固定 :i2在散块图( TT) 中拖动覆盖时发生崩溃3612)</li>
+							<li>固定 :CSV导入不为一些文件工作的文件( TT)3616)</li>
+							<li>固定 :Can不使用遥测数据生成轨道映射( TT)3647)</li>
+							<li>固定: 降低最低状态轻度( TT)3648)</li>
+							<li>固定:一个已删除的. ldx文件无法正确更新 LD 数据库</li>
+							<li>固定:设置工作表的细节与时间不符 。xlsx或 xlsm文件已存在</li>
+							<li>固定:自定义 . ldx文件细节在迁移后丢失( TT)3585)</li>
+							<li>固定: 地点/司机/会议文本在数据窗口中剪辑(TT)3580)</li>
+							<li>固定:工作簿下拉需要额外宽度(TT)3581)</li>
+							<li>固定: 转换时导入失败 <i>txt, (英语:csv</i> 数据集</li>
+							<li>固定:在距离模式下信标过渡后,重叠对齐有时不正确</li>
+							<li>固定: 搜索时将下划线作为有效的字词分隔符处理( TT)3571)</li>
+							<li>固定: Lap Ancholed 遥测模式在距离模式中显示的长度大于轨道长度</li>
+							<li>固定: 距离模式在时间不正确 <i>修正速度 G 校正</i> 已启用</li>
+							<li>固定:文件打开 <i>Driver/Vehicle/Venue</i> 过滤器不起作用</li>
+							<li>一般错误修正</li>
+							<li>化妆版用户界面改进</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.21.0066</td>
+								<td class="date">2810月(半天会议)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:长通道名称(&gt;32字符)在装入 LD文件( TT#) 时被切换3727)</li>
+							<li>固定:M800ECU错误分组16更新比特通道</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.21.0062</td>
+								<td class="date">0610月(半天会议)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: LDX 细节加载应当为大小写不敏感</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.21.0058</td>
+								<td class="date">059月(半天)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定: COM 自动化现在允许导出编码的灯塔</li>
+							<li>固定: 设置工作表处理中有时会出现stale 值,直到文件保存为止</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.21.0053</td>
+								<td class="date">206月(3个月)2014</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>新建: "power" 数学函数现在支持基于通道的 exploent</li>
+						</ul>
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>改进的赛车板ASCII进口商支助</li>
+							<li>固定: 查询API如果 i2API 激活已过期, 请求失败</li>
+							<li>固定:在数学通道中应用时间转换时发生崩溃 </li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.21.0030</td>
+								<td class="date">28月(半天)2013</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>新建: 允许拖放, 引擎配置文件导出到Google Earth(TT ) (韩语)3312)</li>
+							<li>新建: 添加悬浮直方图组件到拖动配置文件( TT)3313)</li>
+							<li>新建: 添加到标题中的版本信息( TT)3319)</li>
+							<li>新建:在通道报告( TT) 中允许更改时间格式3322)</li>
+							<li>新建: 添加了“ pulse_ width” 数学函数</li>
+							<li>新建:为导入替代 Pi 添加支持CSV日志文件格式</li>
+							<li>新建:为导入添加支持CSV没有细节部分的日志文件( TT)3094)</li>
+						</ul>
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:数学常数总是显示红色( TT)3174)</li>
+							<li>固定 :GPS更正失败,如果GPS纬度或经度不存在(TT)3217)</li>
+							<li>固定:从 Lap 距离通道计算出的校正距离失败( TT)3254)</li>
+							<li>固定: 打开某些日志文件时发生崩溃( TT)3255)</li>
+							<li>固定: M800 错误/状态组定义(TT)3291)</li>
+							<li>固定:项目在休眠后损坏( TT)3305)</li>
+							<li>固定: 数学常数无法解析( TT )3306)</li>
+							<li>改进i2 API性能( TT)3309)</li>
+							<li>固定 :i2 API许可证失败( TT)3310)</li>
+							<li>固定 :Google MapsURL 检索失败( TT)3311)</li>
+							<li>固定( TT) : 启用时直方图缩放不正确3318)</li>
+							<li>固定: HD- VCS 视频同步</li>
+							<li>固定:如果应用灯塔抵消( TT ) ,拉普拉伸度可能失败 。3365)</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.20.0008</td>
+								<td class="date">318月(半天)2012</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>添加:在将先前的数据加载到项目( TT) 时, 重回主选项的单色状态2874)</li>
+							<li>添加了 Atan2 数学函数( TT)3097)</li>
+							<li>改进通道报告的业绩</li>
+							<li>向微软导出通道报告时添加支持Excel(TT ) (韩语)2150,3010,3012)</li>
+							<li>通道报告现在按日期/时间顺序显示多个外延( TT)3014)</li>
+							<li>将趋势方程强制通过零的分布图选项( TT)2579,2908)</li>
+							<li>允许不装入数据而编辑数学表达式( TT)2936)</li>
+							<li>通道报告现在支持缩放链接区域( TT)2873)</li>
+							<li>i2API: 允许按指定速率检索数据( 可能不同于登录速率)( TT)2789)</li>
+							<li>i2API:对指定范围内的数据检索添加支持</li>
+							<li>i2API: 添加对导出CSV文件 (TT)2659)</li>
+							<li>添加集成_ dist() 数学函数( 跨距离通道集成)( TT)3011)</li>
+							<li>显示方向箭头GPS音轨( TT)2584)</li>
+							<li>在通道编辑器中选择和编辑多个通道时添加支持</li>
+							<li>如果不存在可信赖的圈,则防止在圈内/圈外被确定为最快圈(TT)2485)</li>
+							<li>在导出时包含别名通道( TT )3057)</li>
+							<li>已添加Google Maps支持GPS音轨背景( TT)2583)</li>
+							<li>显示趋势线方程式( TT) 中显示的显著位数的散点图选项2866)</li>
+							<li>散点图允许将趋势方程式复制到剪贴板( TT)2550)</li>
+							<li>允许从其他数学组引用全局数学常数( TT )2933)</li>
+							<li>在打开日志文件屏幕中显示当前路径, 并允许将路径复制到剪贴板( TT)3026)</li>
+							<li>已添加M1启动/停止设备事件</li>
+							<li>添加了对无效的支持GPS按状态通道( TT) 显示速度通道1668)</li>
+							<li>添加:零度(%)GPS速度通道和取消选定通道( TT)1669)</li>
+							<li>更改默认轨道映射生成类型( TT)3048)</li>
+							<li>允许数学表达式中的注释( TT)3027)</li>
+							<li>在打开的工程中添加用于替换通道名称的查找/替换工具</li>
+							<li>支持新建M1通道命名公约</li>
+							<li>在“ 查找和替换” 工具中添加的解释性文本( TT)3171)</li>
+						</ul>
+						<h5>已经解决了这一点:</h5>
+						<ul>
+							<li>固定:导出日志文件can将通道名称切换到32字符( TT)3189)</li>
+							<li>固定( TT ) : 位通道可能被排除在导出/ 分解之外2919,2967)</li>
+							<li>固定: 避免装入重复的比特通道</li>
+							<li>固定:通道报告的标准偏差数字can当显示单位与基准单位不同时不正确</li>
+							<li>固定:通道报告结果可能不正确</li>
+							<li>固定: 手动时间标记和视频同步点不正确导出( TT)2804,3087)</li>
+							<li>固定:重叠数据并不总是以散块图(TT)显示3085)</li>
+							<li>固定: 由具有大量参考点的轨道生成的轨迹图不会在遥测监视器( TT) 中打开1577,2501)</li>
+							<li>固定: 工具栏不符合默认应用程序大小( TT )2993)</li>
+							<li>固定: 时间报告不更新信标的偏移(TT)2549)</li>
+							<li>固定:键盘快捷键在数字编辑控件中不起作用( TT)2997)</li>
+							<li>固定: 打开日志文件屏幕中更正的文件大小排序顺序( TT)2959)</li>
+							<li>固定:在高级数学表达式中使用的/关闭通道不正确( TT)2775)</li>
+							<li>固定: 参考圈can创建错误的圈距离( TT)2335)</li>
+							<li>固定: 分割日志文件不检查文件名称是否已经存在( TT)2168)</li>
+							<li>固定:从剪贴板粘贴一个组件忽略距离模式设置( TT)2438)</li>
+							<li>固定: 自动完成在数学表达式编辑器中显示不正确</li>
+							<li>固定 :i2不导入csv单声道文件( TT)3186)</li>
+							<li>固定 :i2 API崩溃( TT)3187)</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.19.0021</td>
+								<td class="date">025月(半天会议)2012</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>变化在这个方面:</h5>
+						<ul>
+							<li>固定间歇性坠机can使用散点图和全部缩放( TT)3018)</li>
+							<li>固定间歇性坠机can使用覆盖时发生</li>
+							<li>固定坠机can查看报告后发生</li>
+							<li>改进码头窗口颜色和对比度</li>
+							<li>使用自动轮圈生成添加GPS多个日志文件的数据(TT)2853)</li>
+							<li>固定: 某些视频的背景处理可能导致崩溃</li>
+							<li>固定:登记错误i2 Pro接口作为该接口的一部分i2 Standard类型库( TT)2734)</li>
+							<li>添加: 自动加载日志文件, 放在用户指定的文件夹( TT)2932)</li>
+							<li>双击数据密钥后,现在可以打开颜色编辑对话框, 而不是主选项对话框的颜色方案页( TT)2941)</li>
+							<li>在选择“ 以项目装入先前的数据” (TT) 时, 记得以前的磁盘选择 。2939)</li>
+							<li>固定: 用户界面在日志卸载时可能冻结( TT)2486)</li>
+							<li>固定: 日志未打开i2在日志目录更改后卸下日志</li>
+							<li>为记录卸载和查看配置溅射屏幕所做的化妆改进</li>
+							<li>将重叠的分数/最大值/avg统计数据添加到时间/时差图(包括悬浮亮度支持)(TT)2943)</li>
+							<li>正在更改 datum(从时间/ 距离图) 会导致所有“ 链接” 组件更新( TT)2940)</li>
+							<li>添加到散点图中的 datum 游标(只读)</li>
+							<li>添加到脚本中的科学标记支持( TT)2934)</li>
+							<li>改进对接系统WindowsXP (TT) (中文(简体) ).2938)</li>
+							<li>添加边距并删除通道对接窗口的客户端边缘</li>
+							<li>允许点击未绑定的码头窗口打开/关闭</li>
+							<li>固定: 查看设备配置不与 SDL3 管理器( TT) 工作2830,2915)</li>
+							<li>CDL3 已添加支持</li>
+							<li>已添加MoTeC CSVAiM 导入的数据转换器( TT)2960)</li>
+							<li>防止空白许可证请求( TT)2935)</li>
+							<li>绘制时不包括零拉特/长样本gps轨道地图或导出到google earth(TT ) (韩语)2898)</li>
+							<li>
+								添加角度% unit 使通道(如 Throttle 位置) 映射到正确的% unit (TT) (韩语)1844)
+							</li>
+						</ul>
+					</div>
+				</div>
+
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.18.0017</td>
+								<td class="date">108月(半天)2011</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>变化在这个方面:</h5>
+						<ul>
+							<li>添加: 扩展缩放选择( E)Shift+Click缩放摘要bar) (TT语2847)</li>
+							<li>添加: 保存/ Restore 将选择缩放到所有外延选择( TT)2849)</li>
+							<li>添加“ 打印到剪贴板” 支持( TT)2850)</li>
+							<li>添加了“ 选择所有快圈 ” 热键 :Ctrl+Alt+F(残疾)2851)</li>
+							<li>固定 :GPS信标插入显示不正确的滑动时间( TT )2857)</li>
+							<li>固定:现在“ Reference Lap”导出文件夹Windows 7符合( TT)2860)</li>
+							<li>固定: 重新打开日志文件( TT) 后将四舍五入数字细节2891)</li>
+							<li>固定 :Google Earth文件未正确显示坐标( TT)2337) </li>
+							<li>固定:不同通道的颜色因外延而异( TT)2665)</li>
+							<li>固定: “编辑细节”图标状态不正确( TT)2754)</li>
+							<li>固定: 使用轨迹映射生成GPS有时造成时间报告摘要不一致(TT)2806)</li>
+							<li>改进: “XY Plot” 计算和渲染时间( TT)2839)</li>
+							<li>改进:“ 添加视频文件” 对话框维护上一个文件夹, 支持 。mp4扩展名( TT)2777,2801)</li>
+						</ul>
+					</div>
+				</div>
+
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.17.0014</td>
+								<td class="date">195月(半天会议)2011</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>变化在这个方面:</h5>
+						<ul>
+							<li>固定:当同一视频有多个副本时, 视频同步不能工作</li>
+							<li>固定: 无法查看ACL 设备配置,除非安装了破折号管理器( TT)1826)</li>
+							<li>添加“ 更正”GPS..."所有项目类型的工具菜单项( TT)2348)</li>
+							<li>固定 :GPS覆盖时, 速度通道会变为不正确GPS文件为非文件GPS文件 (TT )2818)</li>
+							<li>在由于编码不兼容而无法播放视频时,改进反馈(TT)2819)</li>
+							<li>添加添加/删除/编辑自定义细节的能力( TT)2755)</li>
+							<li>添加到数学对话框中的多选择操作( TT)2766)</li>
+							<li>已添加GPS时间对齐模式( TT)2767)</li>
+							<li>曲线添加单位( TT)2802)</li>
+							<li>固定: 通道报告在设置工作表更改时不更新( TT)2573)</li>
+							<li>允许数学插件以已有名称生成通道( TT)2759)<br />(注:要使用此功能,您的数学插件必须支持新的 IMtcMathPluginExt1 接口)<br /></li>
+							<li>为计算任何通道的距离差异而添加的偏差_ dist( x) 数学函数( TT)2762)<br />(注:差异数据只在主要选择范围内才合理)<br /></li>
+							<li>添加基于时间的颜色图( TT)2764)</li>
+							<li>i2API: 允许分离( 单个连接)i2届会(TT)2779)</li>
+							<li>i2API: 退出时不要更新工程 SRU( TT)2790)</li>
+							<li>i2API: 创建数据对话框can计算一个样本短( TT)2791)</li>
+							<li>添加选项以显示时间/ 距离图中的视频同步点</li>
+							<li>工程在之后无法装入的固定问题GPS纬度/经度通道被修改(TT)2737)</li>
+							<li>添加: 设备事件说明</li>
+							<li>改进: 日志解码器现在只在日志设置不同时拆分文件。它添加了固件启动和动力循环的设备事件 。</li>
+							<li>固定: 不止一次与日志文件相关的视频文件</li>
+							<li>添加:对创建于MoTeCVCS( TT ) (% 1)2430)</li>
+							<li>添加:M84ECU支助</li>
+							<li>将 ASF 媒体文件添加到所支持的媒体文件类型列表( TT)2016)</li>
+							<li>改进背景业务期间的反馈(TT)2023)</li>
+							<li>改进自动视频同步操作的反馈(TT)2022)</li>
+							<li>视频搜索文件夹现在进行递归搜索(TT)2024)</li>
+							<li>固定: 转换向导崩溃( TT)2709)</li>
+							<li>已添加 :i2 API用于导出MATLAB文件 (TT)2659)</li>
+							<li>固定 :i2 API如果时间/距离图处于距离模式( TT) 中, 则使用创建数据源的方式发出问题2649)</li>
+							<li>改进:i2 API提供样本数据的规则现在不那么严格(TT)2658)</li>
+						</ul>
+					</div>
+				</div>
+
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.10.0035</td>
+								<td class="date">289月(半天)2010</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>变化在这个方面:</h5>
+						<ul>
+							<li>改进:联网设置工作表(TT)1358)</li>
+							<li>改进:改进背景颜色GPS音轨( TT)1613)</li>
+							<li>固定 :i2 GPS更正不删除重复样本( TT )1661)</li>
+							<li>改进: 设置工作表兼容性Excel 2007(TT ) (韩语)1892)</li>
+							<li>
+								改进:自动信标开启GPS职位在i2(TT ) (韩语)1986)
+								<ul style="margin-top:0cm;">
+									<li>转到"Tools QQ Lap Editor",点击"by"GPS..."在"自动插入"组中的按钮. </li>
+									<li>当前游标位置的纬度和经度是自动选择的 。</li>
+								</ul>
+							</li>
+							<li>改进:重置停靠点Windows(TT ) (韩语)2147)</li>
+							<li>固定: 通道报告( TT) 中的随机 Lap 顺序2213)</li>
+							<li>改进:在打开的菜单中创建文件夹的能力i2(TT ) (韩语)2346)</li>
+							<li>固定:旧FFT地块不会缩放链接( TT )2539)</li>
+							<li>固定 :FFTY轴标签总是显示自动缩放值( TT )2541)</li>
+							<li>固定: Lap 标记图表缩放级别 连续更新游标( TT)2542)</li>
+							<li>固定 :i2数学现在对大小写敏感,以前没有( TT)2555)</li>
+							<li>改进:能够通过API(TT ) (韩语)2602)</li>
+							<li>改进: 设备重置后产生一个单部分圈( TT)2605) </li>
+							<li>添加: 支持显示长通道名称和列出的值 </li>
+							<!-- i2 Beta - 1.09.0053 (5 May 2010) -->
+							<li>计算“取消”选项FFT绘图数据( TT)1654)</li>
+							<li>自动更新开始页码( TT)2349)</li>
+							<li>将通道拖放到图表时, 游标不识别( TT)2365)</li>
+							<li><st1:place w:st="on">维斯塔</st1:place> 不显示数学编辑器中的所有单位( TT)2366)</li>
+							<li>日志ECU错误/ 状态组在导出文件中未提取或不正确( TT)2397)</li>
+							<li>SDL3 视图设备配置不起作用( TT)2420)</li>
+							<li>i2当分裂时间报告( TT) 中缺少分裂时冻结2436)</li>
+							<li>导出数据时整数溢出( TT)2461)</li>
+							<li>日志文件随磁盘打开0作为第一个飞行圈而不是圈1(TT ) (韩语)2467)</li>
+							<li>单击或按键快捷键以最大化组件( TT)2499)</li>
+							<li>地点名称有字符长度限制i2但不是破折号管理器( TT)2507)</li>
+							<!-- i2 Beta - 1.08.0054 (1 March 2010) -->
+							<li>添加: 能够获取两个日志文件, 相互抵消,然后将通道合并为单个(导出)日志文件</li>
+							<li>固定: 错误/ 状态通道不会显示 。 (TT)2396)</li>
+							<!-- i2 Beta - 1.07.0012 (8 December 2009)-->
+							<li>固定 :i2不显示状态/ 错误通道( TT )2364)</li>
+							<li>改进:如果无法应用到工程中所有打开的文件, 则删除通道上的单元覆盖</li>
+							<!-- i2 Beta - 1.07.0001 (10 November 2009)-->
+							<li>添加: 帮助关于数据导入器中的每个主题i2 Pro文件转换向导</li>
+							<li>添加:文件转换向导样本输入文件( E)C:\Program文件% 1MoTeC\i2\1.0\ samples\ conversion 样板 )</li>
+							<li>
+								新建可激活特性
+								<ul>
+									<li>
+										<b>从 RacePak 导入ASCII数据集</b>
+										<br />允许文件转换向导进入i2 Pro从 RacePak 转换ASCII数据集文件到MoTeCPro 日志文件 。 (TT)1799)<br />
+									</li>
+								</ul>
+							</li>
+							<!-- i2 Beta - 1.06.0006 (15 October 2009)-->
+							<li>
+								新建可激活特性
+								<ul>
+									<li>
+										<b>从EFI进口ASCII数据集</b><br />
+										允许文件转换向导进入i2 Pro从 EFI 转换ASCII数据集文件到MoTeCPro日志文件.<br />
+									</li>
+								</ul>
+							</li>
+							<li>改进:现在导出数据可以输出特定的数学通道,而不需要输出所有通道(TT)1656,1967)</li>
+							<li>固定: 散块图的复制件现在保持手动缩放( TT)1648)</li>
+							<li>改进: 数据窗口现在根据文件细节排序文件顺序( TT)1849)</li>
+							<li>固定: 参考页创建不再去除前导零( TT)1884)</li>
+							<li>固定:地点长度不再轮到0英里长度的 dps( TT)1906)</li>
+							<li>改进:现在查找括号内的字符(TT2079)</li>
+							<li>改进:说明现在更加明显。 (TT)2207)</li>
+							<li>固定 :GPS长值出口( TT)2279)</li>
+							<li>固定:从打开的文件对话框复制并粘贴( TT)2284)</li>
+							<li>改进: 将输出文件分割开来,现在只输出真实的通道( TT)2327)</li>
+							<li>添加: VB.net 样本文件i2 API(C:\Program文件% 1MoTeC\i2\1.0\ samples\i2API\VB.NET) (韩语).</li>
+						</ul>
+					</div>
+				</div>
+
+
+				<div class="release">
+					<div class="version">
+						<table>
+							<tr>
+								<td class="revision">版本1.0.5.0013</td>
+								<td class="date">259月(半天)2009</td>
+							</tr>
+						</table>
+					</div>
+					<div class="content">
+						<h5>新内容:</h5>
+						<ul>
+							<li>该MoTeC激活系统允许在i2 Pro通过使用激活文件来启用。</li>
+							<li>客户can通过该程序购买激活文件MoTeC商报网.</li>
+							<li>一个激活文件允许特殊功能运行一段时间,一般为一年.</li>
+							<li>i2将在任何功能到期前通知用户。</li>
+							<li>激活将只在一台物理计算机上运行。</li>
+							<li>
+								新的可激活特性
+								<ul>
+									<li><b>打开MoTeC标准日志文件在i2 Pro</b><br />允许i2 Pro打开标准日志文件,这些文件是在硬件上创建的,但没有ProAnalysis升级。<br /></li>
+									<li><b>从 Pi 导入ASCII数据集</b><br />允许文件转换向导进入i2 Pro从 Pi 工具箱版本转换ASCII数据集版本2将文件移至MoTeCPro日志文件.<br /></li>
+									<li>
+										<b>i2 API-i2应用程序编程接口 - 需要i2 API特性许可证</b><br />该i2 API是一个允许您使用 <u>访问和操纵i2和日志文件数据</u> 从工具,包括:Excel,Matlab, VB, C#等. 互联网档案馆的存檔,存档日期2013-09-02.,.<br />
+										<ul>
+											<li>装入任意一种MoTeC日志文件 (.ld文件).</li>
+											<li>读取日志文件数据, 包括通道、 范围/ 镜头/ beacons 和细节 。</li>
+											<li>创建新日志文件和通道 。</li>
+											<li>导出 Pro 日志文件 。</li>
+											<li>该i2 API can用于支持COM技术的任何语言。</li>
+											<li>详情请参考样本文件。API用于。</li>
+											<li>要使用此特性,请购买i2 API您的特性许可MoTeC毒贩</li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<li>
+								被忽略的灯塔
+								<ul>
+									<li>i2现在已意识到灯塔内记录的灯塔。它们被显示为被忽略灯塔,环圈不是由它们产生的。 (TT)1507)</li>
+									<li>请将您的管理器软件升级到最新版本以启用此功能 。</li>
+								</ul>
+							</li>
+						</ul>
+						<h5>变化在这个方面:</h5>
+						<ul>
+							<li>添加: 视频自动与 VSM对齐的用户调整 (TT)2026)</li>
+							<li>改进:通过使用高质量编码器进行视频回放。 (TT)2020)</li>
+							<li>固定 :i2问题过滤别名通道( TT)1498)</li>
+							<li>固定: 生成数据的通道过滤器i2(TT ) (韩语)1664)</li>
+							<li>固定: 通道报告错误, 并记录通道来自32位高级数学( TT)1885)</li>
+							<li>固定:在通道编辑器中按样本率排序时排序顺序( TT)1893)</li>
+							<li>固定 :32位条件通道显示为 N/ A( TT)1943)</li>
+							<li>添加: 切换通道报告以忽略插值数据i2(TT ) (韩语)1905)</li>
+							<li>添加: 将Value(t) 函数输入数学插件和i2 API。获取一个在时间t插值的通道值。</li>
+							<li>固定:当显示包含许多大型日志文件的文件夹( TT) 时,文件打开对话框有很长的延迟2247)</li>
+							<li>固定 :i2在打开日志文件( TT) 上崩溃1690)</li>
+							<li>固定 :i2导出通道报告时崩溃 。</li>
+							<li>固定:从 " 下载设备i2" 之后不会装入数据.</li>
+							<li>固定 :i2如果目录尚未创建,则不创建遥测轨道图.</li>
+							<li>添加: 具有获取通道WRT另一个通道的衍生功能.</li>
+							<li>固定 :i2选中时从 ADL3 而不是 ADL2 下载 。 (TT)1875)</li>
+							<li>固定:从中获取日志数据i2,选择 ADL2 打开 ADL3 管理器。 (TT)1995)</li>
+							<li>固定:最快速的拉普时间持续更新, 并正确显示在文件打开屏幕中 。 (TT)1762)</li>
+							<li>固定: 信任的 Laps 设置被保存 。 (TT)1765)</li>
+							<li>固定:文件&gt; 获取日志数据,如果选择错误的设备, 则导致崩溃 。</li>
+							<li>改进:i2现在通知用户当内存耗尽时分配一个通道,并在 View QQ Messages 窗口中写入一个注释.</li>
+						</ul>
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+	</div>
+
+ <script type="text/javascript">
+
+  var coll = document.getElementsByClassName("collapsible");
+  var i;
+
+  for (i = 0; i < coll.length; i++) {
+	coll[i].addEventListener("click", function() {
+		this.classList.toggle("active");
+		var content = this.nextElementSibling;
+		if (content.style.maxHeight){
+		  content.style.maxHeight = null;
+		} else {
+		  content.style.maxHeight = content.scrollHeight + "px";
+		}
+	});
+  }
+ </script>
+
+</body>
+</html>

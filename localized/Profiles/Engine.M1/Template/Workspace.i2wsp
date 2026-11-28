@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Analysis Version="102" ProfileId="Engine.M1" Name="Analysis" ShowOverlays="1" LayoutLocked="0" ExcludeUntrusted="1" IncludeOverlays="0" AbsSplitterPos="2220">
+  <DataSelect SelectFastestOnLoad="1" DefaultShowDisabled="0">
+    <Explore HRef="C:\MoTeC\Logged Data\Samples\Engine" />
+  </DataSelect>
+  <ValuesWindow SplitterPos="7739" ShowTrack="0" />
+  <ChannelsWindow />
+  <DockWindows>
+    <DockWindow Id="Data" Visible="1" IsDocked="1" IsPinned="1" DockOffset="0" DockSide="35" DockIndex="0" Width="290" />
+    <DockWindow Id="Channels" Visible="1" IsDocked="1" IsPinned="1" DockOffset="0" DockSide="35" DockIndex="1" Width="220" />
+  </DockWindows>
+  <DataExport Path="C:\MoTeC\Logged Data" Selection="0" Rate="0" Flags="0" />
+  <Workbooks Active="默认">
+    <Workbook Name="默认" XRef="Workbooks\Default.i2wkb" />
+  </Workbooks>
+</Analysis>

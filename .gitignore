@@ -1,0 +1,8 @@
+__pycache__/
+.build/
+/base_ACC 中文/
+/findings.md
+/progress.md
+/task_plan.md
+*.ld
+*.ldx

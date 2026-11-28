@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Analysis Version="102" ProfileId="Circuit" Name="Analysis" ShowOverlays="0" ExcludeUntrusted="1" IncludeOverlays="0" AbsSplitterPos="2210">
+  <LatGTrackGen />
+  <DataSelect SelectFastestOnLoad="1" DefaultShowDisabled="0">
+    <Explore HRef="C:\MoTeC\Logged Data\Samples\Circuit" />
+  </DataSelect>
+  <ValuesWindow SplitterPos="7739" ShowTrack="1">
+    <Control Id="MoTeC.TrackPos" Name="CursorWindowTrack" Supports="0" RectGridPts="0,0,30,30" DisplayTitleBar="0" LinkTo="Driver:Driver General:Copy (1) of Copy (1) of Time/Distance [1]" LinkZoom="1" ModeId="" ShowDataLegend="1" DataExtent="-1" Version="2" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1" UseLocalColors="0">
+      <ComponentColorScheme>
+        <Entry Name="CptDataBackground">
+          <RenderMode Mode="SCREEN" RGB="0,128,0" />
+          <RenderMode Mode="PRINT" RGB="255,255,255" />
+        </Entry>
+        <Entry Name="CptDataForeground">
+          <RenderMode Mode="SCREEN" RGB="255,255,255" />
+          <RenderMode Mode="PRINT" RGB="0,0,0" />
+        </Entry>
+        <Entry Name="RangeMark">
+          <RenderMode Mode="SCREEN" RGB="200,0,0" />
+          <RenderMode Mode="PRINT" RGB="200,0,0" />
+        </Entry>
+      </ComponentColorScheme>
+      <TrackMapWindow>
+        <SizeScheme>
+          <SizeSchemeEntry Name="Cursor" INTValue="7" />
+          <SizeSchemeEntry Name="Detail" INTValue="1" />
+          <SizeSchemeEntry Name="Material" INTValue="1" />
+        </SizeScheme>
+      </TrackMapWindow>
+    </Control>
+  </ValuesWindow>
+  <ChannelsWindow />
+  <Control Id="MoTeC.TrackPos" Name="TrackPosCtrl.inner" Supports="0" RectGridPts="0,0,30,30" DisplayTitleBar="0" LinkTo="Driver:Driver General:Copy (1) of Copy (1) of Time/Distance [1]" LinkZoom="1" ModeId="" ShowDataLegend="1" DataExtent="-1" Version="2" ShowSectLabels="0" ShowSectMarks="1" LinkCursor="1" UseLocalColors="0">
+    <ComponentColorScheme>
+      <Entry Name="CptDataBackground">
+        <RenderMode Mode="SCREEN" RGB="0,128,0" />
+        <RenderMode Mode="PRINT" RGB="255,255,255" />
+      </Entry>
+      <Entry Name="CptDataForeground">
+        <RenderMode Mode="SCREEN" RGB="255,255,255" />
+        <RenderMode Mode="PRINT" RGB="0,0,0" />
+      </Entry>
+      <Entry Name="RangeMark">
+        <RenderMode Mode="SCREEN" RGB="200,0,0" />
+        <RenderMode Mode="PRINT" RGB="200,0,0" />
+      </Entry>
+    </ComponentColorScheme>
+    <TrackMapWindow>
+      <SizeScheme>
+        <SizeSchemeEntry Name="Cursor" INTValue="7" />
+        <SizeSchemeEntry Name="Detail" INTValue="1" />
+        <SizeSchemeEntry Name="Material" INTValue="1" />
+      </SizeScheme>
+    </TrackMapWindow>
+  </Control>
+  <DockWindows>
+    <DockWindow Id="Data" Visible="1" IsDocked="1" IsPinned="1" DockOffset="0" DockSide="35" DockIndex="0" Width="220" />
+    <DockWindow Id="Channels" Visible="1" IsDocked="1" IsPinned="1" DockOffset="0" DockSide="35" DockIndex="1" Width="220" />
+    <DockWindow Id="Track" Visible="0" IsDocked="0" Position="460,323,701,491" />
+  </DockWindows>
+  <DataExport Path="" Selection="0" Rate="0" Flags="0" />
+  <Workbooks Active="示例">
+    <Workbook Name="示例" XRef="Workbooks\Samples.i2wkb" />
+    <Workbook Name="车手" XRef="Workbooks\Driver.i2wkb" />
+    <Workbook Name="发动机" XRef="Workbooks\Engine.i2wkb" />
+    <Workbook Name="传动系统" XRef="Workbooks\Transmission.i2wkb" />
+    <Workbook Name="制动" XRef="Workbooks\Brakes.i2wkb" />
+    <Workbook Name="悬架" XRef="Workbooks\Suspension.i2wkb" />
+    <Workbook Name="轮胎" XRef="Workbooks\Tyres.i2wkb" />
+  </Workbooks>
+</Analysis>

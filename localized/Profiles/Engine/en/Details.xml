@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Details>
+  <Group Name="摘要" Editor="SummaryDetailEditor">
+	<Detail Id="Event" />
+	<Detail Id="Venue" />
+	<Detail Id="Driver" />
+	<Detail Id="Team" />
+	<Detail Id="Vehicle Id" />
+	<Detail Id="Vehicle Desc" />
+	<Detail Id="Vehicle Number" />
+	<Detail Id="Engine Id" />
+	<Detail Id="Session" />
+	<Detail Id="Short Comment" />
+	<Detail Id="Long Comment" />
+	<Detail Id="Log Date" />
+	<Detail Id="Log Time" />
+  </Group>
+  <Group Name="文件" Editor="NoStatsGeneralDetailsPage">
+	<Detail Id="File Name" />
+	<Detail Id="File Path" />
+	<Detail Id="File Size" />
+  </Group>
+  <Group Name="天气" Editor="EngineWeatherDetailEditor">
+	<Detail Id="Air Temp" />
+	<Detail Id="Baro Pressure" />
+ 	<Detail Id="Rel Humidity" />
+	<Detail Id="Weather Comment" />
+  </Group>
+  <Group Name="设备" Editor="NoStatsGeneralDetailsPage">
+	<Detail Id="Device Type" />
+	<Detail Id="Device Version" />
+	<Detail Id="Device Serial" />
+	<Detail Id="Device Options" />
+  </Group>
+  <Group Name="车辆" Editor="VehicleDetailEditor">
+	<Detail Id="Vehicle Type" />
+	<Detail Id="Vehicle Drive Type" />
+	<Detail Id="Vehicle Weight" />
+	<Detail Id="Fuel Tank Capacity" />
+	<Detail Id="Vehicle Track" />
+	<Detail Id="Vehicle Wheelbase" />
+	<Detail Id="Diff Ratio" />
+	<Detail Id="Gear 1" />
+	<Detail Id="Gear 2" />
+	<Detail Id="Gear 3" />
+	<Detail Id="Gear 4" />
+	<Detail Id="Gear 5" />
+	<Detail Id="Gear 6" />
+	<Detail Id="Gear 7" />
+	<Detail Id="Gear 8" />
+	<Detail Id="Gear 9" />
+	<Detail Id="Gear 10" />
+	<Detail Id="Vehicle Comment" />
+  </Group>
+</Details>

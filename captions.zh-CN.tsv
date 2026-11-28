@@ -1,0 +1,1240 @@
+# English	简体中文
+( e.g. 3% )	（例如 3%）
+Options	选项
+Caption	标题
+Remove	移除
+Edit	编辑
+Show Caption	显示标题
+Show Overlays	显示叠加数据
+Add	添加
+Channel	通道
+(Default Label)	（默认标签）
+Enable Auto Caption	启用自动标题
+Move Up	上移
+Move Down	下移
+Move Left	左移
+Move Right	右移
+Fonts	字体
+Specify Font	指定字体
+Select	选择
+Data Source	数据来源
+Change	更改
+Name	名称
+General	常规
+Layout	布局
+Style	样式
+Auto	自动
+Manual	手动
+Alerts (Real-time Only)	警报（仅实时数据）
+This gauge will flash an alert indicator whenever the\nspecified Alarm is active.	此测量仪将随时显示一个警报指示器\n指定警报已激活。
+Bands	区间
+Colour Bands	颜色区间
+Scale	刻度
+seconds	秒
+Display multiple channels	显示多个通道
+Tiled	平铺
+Number of tile columns	平铺列数
+Overlapped	叠加
+Use the channel Warning/Fault limits.	使用通道的警告和故障阈值。
+Colours	颜色
+Dynamically adjust font size for best fit	自动调整字体大小以适应显示区域
+Below	下限
+Above	上限
+Channels	通道
+Bar	条形仪表
+Track Map	赛道图
+Band Values	区间数值
+Band Colours	区间颜色
+Type	类型
+Show Channel Legend	显示通道图例
+Import	导入
+Corrected Distance	校正距离
+Zero	归零
+Invalidate	标为无效
+Clamp	限幅
+Cursor	游标
+Cursor Style	游标样式
+Quantity	物理量
+Browse	浏览
+Insert	插入
+Display	显示
+Folder	文件夹
+Source Channels	源通道
+Entire Outing	整段出场记录
+Visible Data	可见数据
+Default	默认
+Custom	自定义
+Properties	属性
+Time Extent	时间范围
+Gating	条件筛选
+Exclude data when the value of this channel is less than or equal to zero	排除该通道值小于或等于零的数据
+Manual Scale	手动缩放
+Auto Scale	自动缩放
+Additional Bands	附加区间
+Settings	设置
+Export	导出
+Speed Channel	速度通道
+Additional Channels	附加通道
+Generate the following time channels	生成以下时间通道
+Calc Outing Time	计算出场时间
+File	文件
+Min	最小值
+Max	最大值
+Show Active Channel Only	仅显示当前通道
+Number of Columns	列数
+Point	点
+Square	方形
+Circle	圆形
+Small	小
+Medium	中
+Large	大
+Distance	距离
+Rate	采样率
+Display Unit	显示单位
+Decimal	小数
+Colour	颜色
+Units	单位
+Show Colour Channel Legend	显示颜色通道图例
+Reset	重置
+Cell Reference	单元格引用
+Time	时间
+Math	计算
+Info Options	信息选项
+Show Device Events	显示设备事件
+Show X axis	显示 X 轴
+Lines	线条
+Points	点
+Width	宽度
+Size	大小
+Scale Decimal Places	刻度小数位数
+Display Name	显示名称
+Full Name	全名
+Unit	单位
+Format	格式
+Decimal Places	小数位数
+Up Sampling	升采样
+Display Limits	显示范围
+Mode	模式
+Minimum	最小值
+Maximum	最大值
+Display Warning Limits	显示警告阈值
+Display Fault Limits	显示故障阈值
+Display Warnings & Faults	显示警告和故障
+Clear	清除
+UTC Time	UTC 时间
+Apply Time Offset	应用时间偏移
+Local Time	本地时间
+Venue Time	场地时间
+Enter a name for the Scheme	输入方案名称
+Create new file	创建新文件
+Overwrite existing file	覆盖现有文件
+Available Schemes	可用方案
+Screen	屏幕
+Specify colour	指定颜色
+Print	打印
+Same as Screen colour	与屏幕颜色相同
+Use system Color	使用系统颜色
+Invert Direction	反转方向
+Preview	预览
+Driver	车手
+Information	信息
+Source	来源
+Sample Rate	采样率
+Sample Count	采样点数
+From Cursor	使用游标位置
+From Venue	使用场地位置
+Latitude	纬度
+Longitude	经度
+Detection Radius	检测半径
+Targets	应用对象
+Current Data Source	当前数据来源
+Selected Data Sources	选中的数据来源
+Track Distance	赛道距离
+Beacon to Beacon Distance	信标之间的距离
+Custom Distance	自定义距离
+Laps	圈次
+Beacon Offset	信标偏移
+= Trusted Lap	= 可信圈
+Restore	恢复
+Generate Laps	生成圈次
+using Distance	按距离生成
+using GPS	按 GPS 生成
+Reference Beacon	参考信标
+Set the beacon offset.	设置信标偏移。
+Lap Distance	单圈距离
+Source Range	数据范围
+Ref Lap	参考圈
+Telemetry Options	遥测选项
+Export extra Channels to be used by Telemetry Monitor.	导出遥测监视器所需的附加通道。
+Exported Channels	要导出的通道
+Remove All	全部移除
+Export the selected channel samples based on the current data selection	按当前数据选择范围导出所选通道的采样值
+Cell Reference (Main)	单元格引用（主数据）
+Cell Reference (Overlay)	单元格引用（叠加数据）
+Time Offset	时间偏移
+Note: A 'Time Extent' of 0 exports all samples of the selected range	时间范围设为 0 时，将导出所选范围内的所有采样点。
+Available Workspaces	可用工作区
+Logo	标志
+Description	说明
+Workspace Layouts	工作区布局
+Add Workbook	添加工作簿
+Add Worksheet	添加工作表
+Rename	重命名
+Move To	移动到
+Copy To	复制到
+Delete	删除
+Visible Columns	可见列
+Available Columns	可用列
+Filter	筛选
+All	全部
+There are no Log Files in this Folder.	此文件夹中没有日志文件。
+Selected Files	所选文件
+Summary	摘要
+File Name	文件名
+File Type	文件类型
+Log Files	日志文件
+Selected	所选项
+Start	起点
+End	终点
+Track	赛道
+Vehicle	车辆
+Venue	赛场
+Session	场次
+Comment	备注
+Comments	备注
+Lap	圈次
+Lap Time	单圈时间
+Fastest Lap	最快圈
+Date	日期
+Speed	速度
+Status	状态
+Range	范围
+Data Range	数据范围
+Output	输出
+Output File	输出文件
+Target	目标
+Reference	参考
+Selection	选择范围
+Main	主数据
+Overlay	叠加数据
+Default Settings	默认设置
+Apply	应用
+Close	关闭
+Cancel	取消
+Help	帮助
+OK	确定
+Add Channel	添加通道
+Selected Channels	所选通道
+Available Channels	可用通道
+Channel Name	通道名称
+Value	数值
+Angle	角度
+Place	位置
+Position	位置
+Offset	偏移
+Label	标签
+Title	标题
+Legend	图例
+Reference Lap	参考圈
+Visible	可见
+Hidden	隐藏
+Zoom	缩放
+Grid	网格
+Grid Lines	网格线
+Orientation	方向
+Horizontal	水平
+Vertical	垂直
+Background	背景
+Foreground	前景
+Border	边框
+Size and Position	大小与位置
+Always	始终
+Never	从不
+Enabled	已启用
+Disabled	已禁用
+Relative	相对
+Absolute	绝对
+None	无
+On	开启
+Off	关闭
+% of the duration for historic data	% of 历史数据的持续时间
+% of the window duration as margin	% of 窗口持续时间为边距
+( when bit value is 0 )	(当比特值是)0)
+( when bit value is 1 )	(当比特值是)1)
+(Name or Fingerprint)	(名称或指纹)
+(prefix all generated channels)	(前置所有生成的通道)
+1000 ft	1000ft 时
+10th	10编号
+1320 ft	1320ft 时
+1320 ft Speed	1320ft 速度
+1st	1ST 语句
+2nd	2nd 时
+330 ft	330ft 时
+3D Edge	3D 边
+3rd	3rd 时
+4th	4编号
+5th	5编号
+60 ft	60ft 时
+660 ft	660ft 时
+660 ft Speed	660ft 速度
+6th	6编号
+7th	7编号
+8th	8编号
+9th	9编号
+< Upper Limit	< 上限
+= Trusted Stage	= 可信赛段
+A Channel Report property is changed	通道报告属性已更改
+A log file is closed	日志文件已关闭
+A log file is opened	日志文件已打开
+API Key/Client ID	API密钥/ 客户代号
+Absolute lap	绝对圈
+Accel/Decel Hold Time	Accel/ Decel 持有时间
+Access Denied	拒绝访问
+Actions	行动
+Active	活动
+Active when greater than threshold	超过阈值时活动
+Active when less than threshold	低于阈值时活动
+Active when the channel value matches any of the selected enumerators	通道值匹配任一选中的枚举值时触发
+Add Camera View	添加相机视图
+Add Chart	添加图表
+Add Constant	添加常数
+Add Enumeration	添加编号
+Add Enumeration Value	添加编号值
+Add Group	添加组
+Add Picture	添加图片
+Add Table	添加表单
+Add Video File	添加视频文件
+Add extra margin to Time/Distance Y-Axis manual scales	在时间/距离Y轴手动缩放中添加额外边距
+Additional Bins	附加纸箱
+Additional channels	附加通道
+Additionally display values for these Channels	此外, 显示这些通道的值
+Advanced	高级
+After acknowledgement, do not re-enter the active state for	在确认后, 不再返回活动状态
+After acknowleding an alarm, do not re-enter the active state for	识别出警报后,请不要返回当前状态。
+Air Temperature	气温
+Aliases	别名
+Align with split distances	与分隔距离对齐
+Alignment	对齐
+All channels	所有通道
+All loaded Outings	所有已装入的输出
+Allow overlays	允许重叠
+Allow overlays to modify scale	允许重叠修改缩放
+Also invalidate the following channels	同时取消下列通道
+Alternate Band Colours	替代带颜色
+Alternate band colours	替代带颜色
+Always ask	总是问
+Analysis Name	分析名称
+Anti-Clockwise	反时针
+Apply colour banding to Bar	将颜色带宽应用到Bar
+Apply colour banding to Dial	对拨号应用颜色带宽
+Apply colour banding to Needle	对指针应用颜色区间
+Apply colour banding to Wheel	将颜色带宽应用到轮盘
+Apply the Channel Report orientation to the exported table	将通道报告方向应用到导出表格
+Apply to :	应用到 :
+Asset	资产
+Auto Center using	使用自动居中
+Auto Save	自动保存
+Auto Scale Options	自动缩放选项
+Auto Scale based on channel properties	基于通道属性的自动缩放
+Auto Scale based on results	基于结果的自动缩放
+Auto Scale to the Selected {}	自动缩放到所选区域{}
+Auto Scale to the Zoomed Data	自动缩放到缩放数据
+Auto Select	自动选择
+Auto Size Columns	自动大小列
+Auto Title	自动标题
+Auto generate 'Stages' from the beacon channel	从信标通道自动生成“ 标准 ”
+Auto show Alarms when activated	激活时自动显示警报
+Automatically Advance Synchronised Videos by	自动提前同步视频 :
+Automatically Align Log Data with Videos in the Following Folders	在以下文件夹中自动对齐记录数据
+Automatically Open data added to folder	自动打开添加到文件夹中的数据
+Automatically genearate the report when	自动对报表进行分层化,当
+Automatically index log data (LD) files in the following folders	以下文件夹中自动索引日志数据( LD)文件
+Automatically split the Telemetry stream when the channel condition encounters a rising edge	当通道条件遇到上升边缘时自动分割遥测流
+Automatically update the map whenever the zoom level changes ('API Key' required)	当缩放级别发生变化时自动更新地图(')API需要的钥匙)
+Available Assets	可用资产
+Available Devices	可用设备
+Available Telemetry Sources	可用的遥测源
+Average	平均数
+Axes	坐标轴
+Background Highlight	背景突出显示
+Bad CRC	坏的《儿童权利公约》
+Band Colour	带颜色
+Band Labelling	带状标签
+Band Limits	带宽限制
+Band border values	区间边界值
+Band colours	区间颜色
+Barometric Pressure	气压
+Base Colour for Gradient	渐变的基色
+Beacons	计时信标
+Bin Labelling	Bin 标签
+Bin Settings	Bin 设置
+Bin Values	Bin 值
+Bin Width	宽度
+Bin count	宾数
+Bins	纸箱
+Blend	组合
+Blend begin	混合开始
+Blend end	组合端
+Body	体质
+Bottom	底部( T)
+Brake Status	刹车状态
+Braking Long G threshold	Brking Long G 门槛值
+Bump values are positive	跳跃值为正数
+By Section Type	按分段类型
+By default, the channel is considered active when its value is non zero.	默认情况下,当通道值为非零时,该通道被视为活动.
+By using Google Static Maps, you agree to	通过使用Google静态地图,你同意
+Calc Lap Time	计算拉普时间
+Calc Run Time	Calc 运行时间
+Calc Stage Time	计算赛段时间
+Calculate	计算
+Calculate and display Y axis channel average for each X axis interval	计算和显示每个X 轴间隔的 Y 轴通道平均值
+Calculation	计算
+Camera View	相机视图
+Categories and Sections	类别和科
+Category	类别
+Center	居中点
+Center (smooth using an odd number of samples)	居中(使用奇数样本)
+Centered bands	居中带
+Centered bins	居中纸箱
+Channel 1	通道1
+Channel 2	通道2
+Channel Colours	通道颜色
+Channel Groups	通道组
+Channel Indexing Database	通道索引数据库
+Channel Indexing for large LD files can reduce the time required to perform auto-scale\ncalculations.	大型 LD文件的通道索引can减少自动缩放所需的时间\n计算。
+Channel Report	通道报告
+Channel Selection	通道选择
+Channel X	通道X
+Channel Y	通道 Y
+Channel mappings	通道映射
+Channels for the Report	报告使用的通道
+Channels in Columns	列中的通道
+Channels in Rows	行中的通道
+Chevron	雪佛龙
+Click to open the Google Static Map URL in your browser	点击打开Google浏览器中的静态映射 URL
+Clipboard Print	剪贴板打印
+Clockwise	顺时针
+Close after Split (data will be discarded unless exported)	拆分后关闭(除非导出数据, 数据会被丢弃)
+Close original and open new files	关闭原始文件并打开新文件
+Close original files	关闭原始文件
+Closed Track Threshold	关闭赛道阈值
+Color	颜色
+Color Bands	颜色带
+Colors	颜色
+Colour Channel	颜色通道
+Compact Headers	压缩信头
+Company	连队
+Compass	指南针
+Component	组件
+Component Caption Style	组件说明样式
+Component Colours	组件颜色
+Component Options	组件选项
+Components	组件
+Condition	条件
+Condition Channels	条件通道
+Configure custom details for editing in the Details Editor.\nNote: Numeric details are available for use in Math Expressions.	在细节编辑器中配置自定义的编辑细节。\n注:数字细节可供计算表达式使用.
+Configure trust between Race Control and i2 with a security key	配置种族控制与信任i2带安全密钥
+Configured Telemetry Sources	配置的遥测源
+Confirm	确认
+Constants	常数
+Copy Template Worksheets and Maths into the Workspace	将模板的工作表和计算复制到工作区
+Correct wheel lifts using the Long G Force channel	使用 Long G Force 通道的正确轮升
+Correct wheel locks using the Long G Force channel	使用长G力通道校正轮锁
+Corrected Speed	校正速度
+Corrected Speed Clamp	校正速度剪贴
+Corrected Speed G Correction	修正速度 G 校正
+Corrected Speed Input Channel	已更正的速度输入通道
+Corrections	惩戒
+Create	创建
+Create Notes for these Channels	为这些通道创建注释
+Create run within visible data only	仅在可见数据内创建运行
+Creation Options	创建选项
+Current Range (XXXX)	当前范围( )
+Current Range ({})	当前范围( E){})
+Cursor Size	游标大小
+Cursor Snap	游标吸附
+Cursor Time	游标时间
+Cursor linked globally	全球链接游标
+Custom Folder	自定义文件夹
+Custom Offset	自定义偏移
+DDE	DDE 数据交换
+Damper Vel = derivative(Position x Motion Ratio, Filter Time)	Damper Vel = 衍生工具( 输出 x 运动比, 过滤时间)
+Data	数据
+Data Cache Folder	数据缓存文件夹
+Data Extent	数据范围
+Data File Segments	数据文件部分
+Data Options	数据选项
+Data Selection	数据选择
+Data Source 1	数据来源1
+Data Source 2	数据来源2
+Data Sources	数据来源
+Data View	数据视图
+Data selection (overlay) colours	数据选择( 覆盖) 颜色
+Data selection is changed	数据选择被更改
+Data source	数据来源
+Database Preferences	数据库首选项
+Date Format	日期格式
+Datum linked globally	全球联系的 " 数据 "
+Decoding	解码
+Decrypting	解密
+Default to Previous File Name when Exporting Data	导出数据时默认为上一个文件名
+Defaults	默认
+Define Setup Sheet File Name details	定义设置工作表文件名称细节
+Density	密度
+Detail Type	详细类型
+Details can be modified after conversion via the 'Tools | Details...'\nmenu item.	详情can转换后通过“ Tools QQ细节... ” 修改。\n菜单项目。
+Device	设备
+Device Options	设备选项
+Device Serial	设备序列
+Device Type	设备类型
+Device Version	设备版本
+Dial In	拨号
+Diff Ratio	diff 比率
+Display Lap Speeds	显示拉普速度
+Display Lap Times	显示 圈次 时间
+Display multiple groups	显示多个组
+Distance Channel	距离通道
+Distance Extent	距离范围
+Distance Stretching	距离延伸
+Don't correct past this time	这次不要更正过去
+Double (requires more memory)	双倍( 需要更多内存)
+Double click on a channel	在通道上双击
+Double-clicking on a channel	双击通道
+Draw Size	绘制大小
+Draw Style	绘制样式
+Drive Shaft RPM Channel	驱动轴RPM通道
+Drive Type	驱动形式
+Driven Line	驱动线
+Dropped	已丢弃
+Dropped Rate	下降率
+Edit Colour	编辑颜色
+Edit Details	编辑细节
+Eliminate duplicate samples (via linear interpolation)	消除重复样品(通过线性插值)
+Enable	启用
+Enable 'Secure LD' access via MoTeC KeyPass	启用“ 安全 LD” 访问权限MoTeC KeyPass
+Enable Channel Indexing for LD files greater than	启用 LD文件的通道索引大于
+Enable Colour Bands	启用颜色带
+Enable Colour Channel	启用彩色通道
+Enable Condition	启用条件
+Enable Corrected Distance	启用校正的距离
+Enable Corrected Speed	启用校正速度
+Enable Corrected Speed and Distance	启用校正速度和距离
+Enable Gating	启用条件筛选
+Enable Gear change filtering	启用 Gear 更改过滤
+Enable Marker 1	启用标记1
+Enable Marker 2	启用标记2
+Enable Quick Edit	启用快速编辑
+Enable Telemetry	启用遥测
+Enable idle evaluation of all maths in 'Values'	允许对“ 值” 中的所有计算进行闲置评价
+Enable loose name matching for all channel search fields	启用所有通道搜索字段的松散名称匹配
+Enable this option only if your GPS receiver does not automatically\nsubtract leap seconds from satellite time to arrive at UTC time.	仅在您GPS接收器不自动\n从卫星时间中减去跳跃秒以到达UTC时间。
+End Distance	结束距离
+End Offset	结束偏移
+End User License Agreement	终止用户许可证协议
+Engine ID	引擎标识
+Engine RPM Channel	发动机RPM通道
+Enter a named value for the enumeration.	输入枚举项的名称和值。
+Enter default camera views (one per line)	输入默认相机视图(每行一个)
+Enter in a numerical value to be used in expressions.	输入用于表达式的数字值。
+Enter in consecutive lap times in MM:SS.hh format\ne.g.\t1:24.367\n\t1:23.976	以 MM:SS.hh 格式连续圈次输入\ne.g.\t1:24.367\n\t1:23.976
+Enter the new band boundary value	输入新带边界值
+Enter the password for the setup sheet.	输入设置工作表的密码。
+Enumeration	枚举
+Enumerations	枚举
+Estimator	估计数
+Evaluate the status of the selected channel for each configured 'Telemetry Source'.	评估每个配置的“ 遥测源” 所选通道的状况。
+Evenly spaced bands	均匀空格带
+Event	活动
+Exclude Lambda less than	不包括Lambda小于
+Exclude for this period	本期不包括
+Exclude untrusted	排除无信任
+Exclude when RPM Rate greater than	排除何时RPM比率大于
+Exclude when RPM Rate less than	排除何时RPM比率低于
+Export Options	导出选项
+Export Template	导出模板
+Export after Split	拆分后导出
+Export the selected Component 'Print Preview' as an Excel Picture	导出选中的组件“ 打印预览”为Excel图片
+Export..	输出...
+Exports GPS data for display in Google Earth.	出口GPS用于显示的数据Google Earth.
+Expression	表达式
+Extrapolate	外推法( E)
+FFT Points	FFT点
+Failed	失败
+Fastest	最快
+Fastest Time	最快的时间
+File Path	文件路径
+File Size	文件大小
+File is password protected	文件是密码保护的
+Filename	文件名
+Files	文件
+Fill	填充
+Filter time	过滤时间
+Find and Replace only edits channel names used by this project.\r\nIt doesn't modify the channel names in any Log files.	查找和替换仅编辑此工程所使用的通道名称。\r\n它不会修改任何日志文件中的通道名称.
+First Section Name	第一节名称
+First lap number based on the 'Lap Number' channel.	首圈号码基于“ 数字” 通道。
+First lap number based on the 'Start Lap' detail.	首圈号码基于"Start 圈次"的细节.
+Fixed aspect ratio	固定宽度比
+For more help on using Google Maps in i2, visit	需要更多帮助使用Google Maps输入i2访问
+For values	对于数值
+Force Zero Intercept	强制零拦截
+Formula	公式
+Free Users	免费用户
+Frequency Response Function (FRF)	频率反应函数(FRF)
+From Time	从时间开始
+Front	前线
+Front Left	左边
+Front Right	右边
+Fuel Tank Capacity	燃料罐能力
+Full Screen Mode	全屏模式
+Function Help	函数帮助
+Functions	职能
+G sensor lag time	G 传感器滞后时间
+GPS Channels	GPS通道
+GPS Date	GPS日期
+GPS Latitude	GPS纬度
+GPS Longitude	GPS经度
+GPS Speed	GPS速度
+GPS Time	GPS时间
+Gear	齿轮
+Gear Channel	齿轮通道
+Gear Filter Settings	齿轮过滤器设置
+Gear Ratio	齿轮比
+Generate 'Clutch Slip' channel.	生成“ 剪切滑动” 通道。
+Generate 'Corr Lap Dist' channel	生成“ Corr 圈次 Dist” 通道
+Generate 'Corr Run Dist' channel	生成“ Corr Run Dist” 通道
+Generate 'Corr Stage Dist' channel	生成“ Corrstage Dist” 通道
+Generate 'Input Shaft Speed' channel.	生成“ 输入轴速度” 通道。
+Generate Acceleration Results	生成加速结果
+Generate Deceleration Results	生成减速结果
+Generate Summary Max Table	生成摘要最大表格
+Generate Summary Min Table	生成摘要列表
+Generate from Setup Sheet Channels Matching	从设置工作表通道生成匹配
+Generate laps only	只生成圈
+Generate laps with seperate 'In' && 'Out' laps	以“ in” 键生成圈&&'出圈'
+Generate the 'UTC Time' channel from GPS channels	生成“ ”UTC时间通道从GPS通道
+Generated Channels	生成的通道
+Google Map	Google地图
+Gradient	渐变
+Gradient Fill	渐变填充
+Graph Settings	图表设置
+Greater than max	超过最大值
+Headers	页眉
+Headings	标题
+Hi [%]	[%] (中文(简体) ).
+Hi/Lo Speed	嗨/ 乐速( Lo)
+Hi/Lo Speed Boundary	希/ 洛高速边界
+Hide the following items when in full screen mode	在全屏模式下隐藏以下项目
+High	高级
+High (Print)	高( 打印)
+Highlight Maximium Items	突出显示 Maxim 项
+Highlight Minimum Items	突出显示最小项目
+Highlight Samples between Main && Datum Cursors	突出显示主样本&&Datum 游标
+Highlight sections that are within a percentage of the fastest	突出显示在最快百分比以内的部分
+Highlighted Vehicles	突出车辆
+Horizontal Layout	水平布局
+Hours, Minutes && Seconds (h:m:s)	小时,分钟&&秒( 小时:m: s)
+Image	图像
+Image Alignment	图像对齐
+Image Quality	图像质量
+Image Resolution	图像分辨率
+Import from DBC	从DBC
+Imported to	已导入
+Inactive	非活动
+Include Channels	包含通道
+Include Device Configuration	包含设备配置
+Include Distance Data	包含远程数据
+Include Math Channels	包含计算通道
+Include Overlays	包含重叠
+Include Run Details	包含运行细节
+Include Time Stamp	包含时间戳
+Include math channels	包含计算通道
+Include overlay data when calculating auto scales	计算自动缩放时包含叠加数据
+Include overlays	包含覆盖
+Include these details	包括这些细节
+Include untrusted	包含未信任
+Include untrusted data when calculating auto scales	在计算自动缩放时包含不信任的数据
+Include untrusted ranges	包含不可信区域
+Indicator Type	指标类型
+Initial Coefficients	初始系数
+Initial Scale	初始缩放
+Inner Line	内线
+Input	投入
+Inputs	输入
+Insert Channel	插入通道
+Insert Constant	插入常数
+Insert Function	插入函数
+Insert Range	插入范围
+Installed Plugins	安装插件
+Installed Version	已安装版本
+Interpolate	内插
+Interpolate Track Positions (for smoother updates)	内插赛道位置( 用于更平滑的更新)
+Interpolate at boundaries	在边界内插入
+Interpolation	内插
+Interpolation Curve	内插曲线
+Interval Width	区间宽度
+Invalidate GPS Speed	标为无效GPS速度
+Invalidate dropped samples	无效丢弃样品
+Invalidate droupouts longer than	无效执行时间长于
+Inverse Lateral G Channel	反向 G 通道
+Invert Stacking	反向堆叠
+Items	项目
+Join Samples (with a line)	加入样本( 带行)
+KB	KB 语句
+KB/s	KB/s 类
+Key	密钥
+Key Search	密钥搜索
+Key-based authentication	基于密钥的认证
+KeyPass Preferences	KeyPass首选项
+KeyPass Server	KeyPass服务器
+Keys	密钥
+LA	洛杉矶
+LOADED FILE	租赁文件
+Label Band Borders	标签带边框
+Label Band Centers	标签乐队中心
+Label every	标注间隔
+Labels	标签
+Lambda Settings	Lambda 设置
+Lambda sensor delay	Lambda 传感器延迟
+Lane	莱恩
+Lap Axis	拉普轴
+Lap Display Format	圈次 显示格式
+Lap Distance Channel	拉普远程通道
+Lap Naming	圈次 命名
+Lap Numbering	拉普编号
+Large Sizes	大尺寸
+Lateral G && Speed	横向 G&&速度
+Lateral G Channel	横向 G 通道
+Lateral G Channels	横向 G 通道
+Lateral G Force	横向 G 部队
+Left	左边
+Length	长度
+Less than min	低于最小值
+Limit	限制
+Limit Telemetry to last	将遥测限制为最后
+Limit each telemetry source disk usage	限制每个遥测源磁盘的使用
+Line	线条
+Linear	线性
+Linking	链接
+Lo [%]	乐 [%]
+Load	装入
+Load Log File after import	导入后装入日志文件
+Load Previous Workspace on Startup	启动时装入上一个工作区
+Load previous Log Files	装入上一个日志文件
+Load previous Telemetry Configuration	装入上一个遥测配置
+Local colour scheme	本地颜色方案
+Local telemetry zoom settings.	本地遥测缩放设置。
+Log Date	日志日期
+Log Scale	日志缩放
+Log Time	日志时间
+Logged	日志
+Logged Data Database	登录数据数据库
+Logged Name	记录名称
+Long	长
+Long Comment	长注释
+Long G Channel	纵向加速度通道
+Longitiude	龙蒂乌德
+Longitudinal G Force	纵向G型部队
+Low	低级
+Low (Screen)	低( screen)
+Low Pass Filter Cutoff	低传滤镜截断
+Lower Limits	下限
+Magnitude	宽度
+Main Toolbar	主工具栏
+Maintain a database of log files (LD) for faster search capabilities during 'File Open'	维护日志文件数据库( LD), 以便在“ 打开文件” 期间更快搜索
+Major Divisions	主要部门
+Manage access to Telemetry data via passwords.\nEach Telemetry stream can independently be configured to\nuse the following items	通过密码管理遥测数据的访问权限.\n每个遥测流can独立配置为\n使用下列项目
+Manual Select	手动选择
+Manual scale variance	手动比例差异
+Manually spaced bands	手动间隔带
+Map (North Up)	地图( 北上)
+Mapping Name	映射名称
+Mappings	绘图
+Mappings File	映射文件
+Markers	标记
+Match Case	匹配大小写
+Match Name Only	仅匹配名称
+Match Name and Unit	匹配名称和单位
+Match Unit Only	只匹配单位
+Math Source	计算来源
+Maths	计算
+Maths Options	计算选项
+Mb	移动
+Median	中间数
+Medium Sizes	中等尺寸
+Menu && Toolbar	菜单&&工具栏
+Merge	合并
+Merge Source	合并源
+Merge another Telemetry Source into this item.	将另一个遥测源合并到本项目中。
+Meta Data Folder	Meta 数据文件夹
+MetaData ID	元数据 ID
+Method	方法
+Method Settings	方法设置
+Minimum Straight Distance	最小直线距离
+Minimum Turn Distance	最小转弯距离
+Minor Divisions	小型师
+Minutes && Seconds (m:s)	分钟&&秒数(m:s)
+Minutes && Seconds (m:s.sss)	分钟&&秒数(m:s.sss)
+Momentary	动作
+Motion Ratio	运动比
+MoveDown	向下移动
+MoveUp	向上移动
+Multiline	多线
+Mute audio	静音
+Needle	针头
+New Category	新建类别
+New Channel Name	新建通道名称
+New Section Category details	新章节分类细节
+New Section Type details	新建分段类型细节
+Note	说明
+Note: All sub-folders for each 'Search Folder' are automatically included	注意:每个“ 搜索文件夹” 的所有子文件夹自动包含
+Note: Component 'Print Preview' items are enumerated based on their unique 'Display Caption'	注意: 组件“ 打印预览” 项根据它们独特的“ 演示标题” 列出。
+Note: Editing these settings on a live session may require this Telemetry Source to 'Split'.	注意:在动态会话上编辑这些设置可能要求此遥测源为“ Split ”。
+Note: Indexing occurs the first time an LD file is opened.	注意:索引是第一次打开 LD文件时发生的.
+Note: Lap speed is calculated using the 'Venue Length' detail.	注:拉普速度是使用“ Venue 长度” 细节计算出来的。
+Note: Only displayed when one or more referenced 'Details' are available.	注意: 仅在一个或多个引用的“ 细节” 可用时显示。
+Note: RPM Rate = derivative(Engine RPM, RPM Filter Time)	说明:RPM比率=衍生工具(引擎)RPM,RPM过滤时间)
+Note: Scale Min and Max correspond to rotations of ± 'Limit' °	注:缩放Min和Max对应的旋转为±“Limit” °
+Note: These comparisons are case sensitive!	注意:这些比较对案件敏感!
+Note: This 'Trust %' can be specified on a per log file basis ( see 'Tools | Details...' )	注:此“ 信任% ”can在每个日志文件基础上指定(参见“ 工具 QQ细节... ”)。
+Note: Values may be an expression using implied 'X' and 'Y' channel names. E.g. stat_max(abs('Y')) * 0.8	注意: 值可能是一个表达式, 使用隐含的“X” 和“ Y” 通道名称。例如stat_ max( )abs('Y')) *0.8
+Note: You will need to re-load any logged data for this setting to take effect.	注意:您需要重新装入此设置所需的任何登录数据才能生效。
+Notes	页:1
+Numeric	数字
+Numeric Precision	数字精度
+Offset Type	偏移类型
+Offset amount	偏移量
+Ok	确定
+Old Channel Name	旧通道名称
+Only a Private Key can be used to decrypt data	只有私人密钥can用于解密数据
+Only generate when the Excel Workbook is Active	仅在Excel工作手册已激活
+Only override if logged channel is unitless	仅在已登录的通道没有单位时才覆盖
+Only stretch if within this percentage of the track distance	只在轨距的这个百分比内拉长
+Open Converted Files On Finish	完成时打开已转换的文件
+Open data after Dash/ECU unload	Dash/ 之后打开数据ECU卸货
+Open in Google Earth when complete	打开Google Earth完成时
+Open merged file	打开合并文件
+Order	顺序
+Origin	来源
+Outer Line	外线
+Outline	大纲
+Output File Format	输出文件格式
+Output File Name	输出文件名称
+Output Regression Coefficients at Range Start	范围启动时输出递归系数
+Output Sample Rate	输出样本率
+Outputs	产出
+Overlay Repeat	重叠重复
+Override Active Light Colours	覆盖活动亮色
+Override Bar Colour	覆盖Bar颜色
+Override Indicator Colour	覆盖指标颜色
+Override Status Message	覆盖状态信件
+Override Trace Style	覆盖追踪样式
+Override Wheel Colour	单独指定方向盘颜色
+Override channel units	覆盖通道单元
+Override colours	覆盖颜色
+Overrides	覆盖
+Overwrite Existing Files	覆盖已有文件
+Pacejka	帕切卡语Name
+Parent	父母亲
+Password	密码
+Password-based authentication	基于密码的认证
+Password..	密码...
+Percent	百分数
+Percentage of minimum	占最低百分比
+Pie	馅饼
+Pixel	像素
+Placeholder Text	占位符文本
+Play sound	播放声音
+Please provide a password (case-sensitive) or choose a key file	请提供密码(对大小写敏感) 或选择密钥文件
+Please select your double click preference.\nYou can change this at any time by selecting the Tools|Options menu item.	请选择双击偏好。\n你个can通过选择“ 工具 选取” 菜单项, 随时更改此选项。
+Please select your double-click preference.\nYou can change this at any time by selecting the Tools|Options menu item.	请选择双击首选。\n你个can通过选择“ 工具 选取” 菜单项, 随时更改此选项。
+Plot the Selected {}	绘制选中的{}
+Plot the Zoomed Data	绘制缩放数据
+Point Size	点大小
+Point Style	点样式
+Points and Lines	点和线
+Points and Trend Line	点和趋势线
+Polarity	极性
+Polynomial	单数
+Position FL	FL 位置( 位置 )
+Position FR	FR 立场
+Position Front	位置前置线
+Position RL	位置 RL
+Position RR	职位RR
+Position Rear	位置后倾
+Positive channel values rotate the wheel	正通道值旋转方向盘
+Print Preview	打印预览
+Printer Logo	打印机日志
+Profile	配置模板
+Project settings used to calculate damper velocities from suspension positions.	根据悬架位移计算减振器速度的项目设置。
+Provide a comma separated list of vehicles to highlight, e.g. '65, 888'	提供一个逗号分隔的车辆清单,以突出显示,例如 "65,888'
+Provide a detail based condition to target specific data sources.	提供针对特定数据来源的详细条件。
+Provide starting coefficients and optional limits for Pacejka regression calculations.\nUse a custom profile (row) to group different sets of constraints.	为 Pacejka 回归计算提供起始系数和可选限制。\n使用自定义配置文件( row) 来组合不同的约束。
+Push DDE updates every	按下 DDE 更新时速
+RPM Filter Time	RPM过滤时间
+Race Control	种族控制
+Race Control Key	种族控制密钥
+Raise Worksheet	提升工作表
+Raise the 'Alarm View' whenever alerts are active	当警报激活时, 提升“ 警报视图 ”
+Range Group	范围组
+Ranges	范围
+Reaction Time	反应时间
+Rear	后边
+Rear Left	左后边
+Rear Right	右后边
+Rebound values are positive	重载值为正值
+Receive Rate	接收率
+Received	实收
+Received Channels	已接收通道
+Recent Export Folder	最近的导出文件夹
+Recent Unload Folder	最近的卸载文件夹
+Reduce CPU usage during animation	动画中减少 CPU 使用量
+Reference Marker	参考标记
+Refresh	刷新( E)
+Register To	注册到
+Relative Humidity	相对湿度
+Relative to most recent 'Live' lap	相对最近的"生活"圈
+Remind me again in	提醒我一下,你再给我回电话
+Remove from component	从组件中删除
+Removes it from the component	从组件中删除
+Removes the channel from the component	从组件中删除通道
+Render Background	渲染背景
+Render Face	渲染的面孔
+Render Frame	渲染框架
+Render N/S/E/W	变形器 N/S/E/W
+Report	报告
+Report Table	报表表
+Report on	报告
+Report on Track Sections	关于轨迹段落的报告
+Request	请求
+Requires the Gear Ratios to be configured in the Details Editor.	需要在细节编辑器中配置吉尔比。
+Reset Now	现在重置
+Reset Settings	重置设置
+Resetting the LD database will causes all files within the 'Search Folders'\nto be re-indexed.	重置 LD 数据库将生成“ 搜索文件夹” 内的所有文件\n将重新索引。
+Resetting the video sync database will cause all video files\nwithin the 'Search Folders' to be re-processed.	重置视频同步数据库将生成所有视频文件\n在“搜索文件夹”中重新处理。
+Resolve	决断
+Result Unit	结果股
+Results	结果
+Retrieve all available data	获取所有可用数据
+Retrieve available data from	获取可用数据
+Retrieve last	上次获取
+Retrieve now	获取现在
+Reverse	反转
+Reverse the major axis	反转主轴
+Reverse the result of the condition	条件结果的反转
+Reversed	已反转
+Right	对
+Rotate model	旋转模式
+Row Major	行主线
+Run Details	运行细节
+Run Name	运行名称
+Run command after Dash/ECU unload	在 Dash/ 之后运行命令ECU卸货
+Running Lap Time	运行拉普时间
+Sample	样本
+Samples Folder	样本文件夹
+Save As	另存为
+Save Scheme	保存方案
+Save Setup Sheets to a custom folder	将设置工作表保存到自定义文件夹
+Save Workspace on Exit	退出时保存工作区
+Scale Factor	缩放因子
+Scale Lines	缩放线条
+Scale Max:	缩放最大 :
+Scale Min	缩放最小
+Scale Mode	缩放模式
+Scan	扫描
+Schemes	计划
+Screen Logo	屏幕日志
+Screen Position	屏幕位置
+Search	搜索
+Search Folders	搜索文件夹
+Search Subfolders	搜索子文件夹
+Second Section Name	第二节名称
+Seconds (s)	秒数(s)
+Seconds (s.sss)	秒数( 秒数)
+Section Generation Settings	区生成设置
+Section Info	分段信息
+Section Length	分段长度
+Section Name	分段名称
+Section Properties	分段属性
+Section Type name	分段类型名称
+Section Types	节 类型
+Sections	分段
+Sections in Columns	列中的分段
+Sections in Rows	行中的分段
+Select Scheme	选择方案
+Select an existing Race Control Public Key File	选择现有的种族控制公钥文件
+Select fastest lap after data open	数据打开后选择最快的一圈
+Select up to four similar channels for monitoring	选择最多四个类似的监测通道
+Selected Outings	选中的出处
+Selected {}	所选项{}
+Send data via DDE as	通过 DDE 发送数据为
+Sequence Error Rate	序列错误率
+Sequence Errors	序列错误
+Server	服务器
+Set/Reset	设置/重置
+Setup Sheet Options	设置工作表选项
+Setup Sheet file	设置工作表文件
+Setup sheets are password protected	设置工作表为密码保护
+Severity	严重性
+Short	短数
+Short Comment	简短评论
+Show	显示
+Show 'Offset' columns in 'Data' window	在“ Data” 窗口中显示“ 关闭” 列
+Show 'Speed Points'	显示“ 指定点 ”
+Show Channel Unit	显示通道单位
+Show Channel Value	显示通道值
+Show Data Density	显示数据密度
+Show Data Samples	显示数据样本
+Show Date	显示日期
+Show Datum	显示大调
+Show Datum Delta	显示 Datum 三角洲
+Show Equation	显示方程式
+Show Google Map as background	显示Google地图为背景
+Show Grid Lines	显示网格线
+Show Grid lines	显示网格线
+Show Heading Arrow	显示标题箭头
+Show Headings	显示标题
+Show Key	显示密钥
+Show Magnitude Value	显示宏大值
+Show Marker band	显示标记带
+Show Maximums	显示最大值
+Show Measurements	显示测量
+Show Minimums	显示最小值
+Show Number of Samples for each Colour Band	显示每个颜色带的样本数
+Show Orientation Value	显示方向值
+Show Overlay Result Ranges	显示重叠结果区域
+Show Scale	显示缩放
+Show Section band	显示分段带
+Show Statistics	显示统计
+Show Status/Errors	显示状态/ 错误
+Show Telemetry Source Legend	显示遥测源图例
+Show Time Zone Summary	显示时区摘要
+Show Time Zone/Offset	显示时区/ Offset
+Show Track	显示赛道
+Show Units	显示单位
+Show Values	显示值
+Show Variance	显示差异
+Show Vehicle Legend	显示车辆图例
+Show Video Sync Points	显示视频同步点
+Show WindSock	显示风索
+Show X axis scrollbar	显示X 轴滚动栏
+Show Y axis	显示 Y 轴
+Show Y axis scrollbar	显示 Y 轴滚动条
+Show Zoom Level	显示缩放级别
+Show a 'Quick Select Colour Scheme' button in the toolbar	在工具栏中显示“ 快速选择颜色方案” 按钮
+Show a channel units column in 'Values'	在“ 值” 中显示通道单位列
+Show a time of day band based on the 'UTC Time' channel.	显示基于 ' '的日间频段UTC时光通道.
+Show background highlight based on Condition channel.	基于条件通道显示背景突现。
+Show channel lanes	显示通道道
+Show channel legend	显示通道图例
+Show channel properties	显示通道属性
+Show colour band boundaries	显示颜色带边框
+Show deltas for Main && Overlay 0 data	显示主三角洲&&叠加数据0数据
+Show in the 'Data' window	在“ 数据” 窗口中显示
+Show legend for all channels	显示所有通道的图例
+Show marker band	显示标记带
+Show max line	显示最大行
+Show min line	显示分钟线条
+Show section band	显示分段色带
+Show section colours	显示分段颜色
+Show section labels	显示分段标签
+Show the main cursor when tracking	跟踪时显示主游标
+Show values	显示值
+Show zero line	显示零行
+Shows its properties	显示其属性
+Shows the channel's properties	显示通道属性
+Significant Digits	重要数字
+Signing Secret	签名保密
+Single (requires less memory)	单身( 需要较少的内存)
+Sizes	大小
+Sky	天空( 天空 )
+Small Sizes	小尺寸
+Smooth Factor	平滑因子
+Smooth by Samples	按采样点数平滑
+Smooth by Time	时空平滑
+Smoothing	平滑状态
+Smoothing Factor	平滑因子
+Solid Fill	固态填充
+Source Axis	源轴
+Source Name	源名称
+Specify Band width	指定带宽
+Specify Distance	指定距离
+Specify InActive Background Color	指定不活动背景颜色
+Specify Time	指定时间
+Specify bin count	指定本数
+Specify bin width	指定组距
+Specify number of Bands	指定带数
+Speed Hysteresis	速度歇斯底里语
+Speed correction threshold	速度校正阈值
+Split At Cursor	在游标下拆分
+Split Section	拆分区
+Split at Cursor and Datum	以游标和数字分割
+Splits	分段
+Stack	堆叠
+Stage Length (MM:SS.hh)	赛段长度( MM: SS. hh)
+Stages	赛段
+Start Angle	启动角度
+Start Distance	开始距离
+Start Lap	开始拉普
+Start Offset	启动偏移
+Start Up	开始
+Start distance	开始距离
+Statistics	统计信息
+Statusbar	状态栏
+Stretch	伸缩
+Stretch laps to the track distance	向轨距伸展
+String	字符串
+Subtract leap seconds	减法跳跃秒
+Suspension Position Channels	暂停位置通道
+Swap	交换
+Swap ↔	换乘 +++
+Swap ↕	换乘 +++
+Sweep Angle	扫描角
+Table	图表
+Team	团队
+Telemetry	遥测
+Telemetry Auto Split	遥测自动分割
+Telemetry Dropout Properties	遥测退出属性
+Telemetry Folder Properties	遥测文件夹属性
+Telemetry Memory Usage Properties	遥测内存使用属性
+Telemetry Properties	遥测属性
+Telemetry Track Map Color	遥测轨道图颜色
+Telemetry Zoom Properties	遥测缩放属性
+Telemetry requires one or more 'Telemetry Servers' to be avaiable on the network.	遥测需要一个或多个"遥测服务器"才能在网络上畅销.
+Tell me more about MoTeC V2	告诉我更多关于MoTeCV2
+Terms of Service for the Google Static Maps API	一般事务人员的服务条件Google静态地图API
+Text	文字
+The following Sections will be added by default	默认情况下将添加以下段落
+The following fucntion keys can be customised to quickly switch between worksheets.	以下模糊键can被自定义在工作表之间快速切换。
+The turn threshold factor affects the number of turns generated.\nEnter a lower factor to create more turns.	转弯阈值因子影响产生转弯的次数.\n输入一个更低的因子以创建更多的转折。
+This can be customised by adjusting the 'Colour Bands' settings.	这个can通过调整“ 颜色带” 设置来定制。
+This feature uses the Google Static Maps API and requires a Google Maps 'API Key' or 'Client ID'.\nThis can be configured under 'Tools | Options | Analysis' menu.	此特性使用Google静态地图API和要求Google Maps'API密钥"或"身份识别".\n这个can将配置在“ Tools QQ选项 分析 ” 菜单下。
+This maths will be enabled when	此计算将在
+This will create a reference lap file that can be used in MoTeC logging devices for Lap Gain Loss prediction or\nTelemetry Monitor for display comparisons.	这将创建一个引用页文件,can用于MoTeC预测Lap损益的伐木设备或\n用于显示比较的遥测监视器。
+Threshold	阈值
+Throttle Position	喉咙位置
+Tile	拼图
+Time Format	时间格式
+Time Of Day	时间
+Time shift all GPS channels	时间的转移GPS通道
+To Time	到时间
+To avoid duplicate channel names, prefix all merged channels with	为避免重复通道名称,所有合并通道的前缀
+Tools	工具
+Top	顶级
+Total Laps	总圈数
+Trace	曲线
+Trace Style	跟踪样式
+Track Colour	赛道颜色
+Track Length	赛道长度
+Track Properties	赛道属性
+Track Size	赛道尺寸
+Track Temperature	赛道温度
+Track Width	赛道宽度
+Treat the above channels as 'Outputs' and use the configured 'Input' channel to estimate the FRF	将上述通道作为“输出”处理,并使用配置的“输入”通道估算 FRF
+Trend Line	趋势线
+Trend Line Bin Width	趋势线 Bin Width
+Trend Line Width	趋势线宽度
+Trigger	触发
+Trust % of Fastest	信托% o最快时间
+Trust Laps that are within this % of the Fastest Lap time	相信这里面的拉普% of 最快的拉普时间
+Trust for autoscale and report calculations	自动缩放和报告计算信任
+Trusted Laps	信任的拉普
+Turn Threshold Factor	旋转阈值因数
+USB Drive	USB驱动
+Unit Mappings	单位绘图
+Universal Time	世界时
+Unknown	未知
+Unresolved Units	未解决单位
+Upper Limits	上限
+Use	使用
+Use 'Telemetry View' on startup	启动时使用“ 远程视图”
+Use Alarms to provide real-time warnings and alerts of incoming Telemetry data.	使用报警规则对收到的遥测数据发出实时警告。
+Use Axis Channel	使用轴通道
+Use Colour Channel	使用彩色通道
+Use Distance channel (Recommended when comparing Telemetry based data)	使用远程通道(在比较基于遥测的数据时推荐)
+Use Global Telemetry Zoom properties	使用全局遥测缩放属性
+Use High Resolution Maps (requires a Google Premium Plan)	使用高分辨率映射( 需要 a)Google ⁇ 计划)
+Use Input Folder	使用输入文件夹
+Use Local Telemetry Zoom properties	使用本地遥测缩放属性
+Use Screen Logo	使用屏幕标记
+Use Speed Channel	使用速度通道
+Use alternate names && units (when available)	使用替代名称&&单位(如有)
+Use fastest value if both channels exist :	如果两个通道都存在,则使用最快值 :
+Use motion ratio to convert suspension position to damper position.\nUse 1.0 if measuring damper position.	使用运动比将悬架位置转换为达姆尔位置.\n使用1.0如果测量大坝人的位置。
+Use straight line when no G channel available	没有 G 通道时使用直线
+Use system colour	使用系统颜色
+Use the first available Channel from	使用第一个可用的通道
+Use these Channels for the Track colour	使用这些通道来显示赛道颜色
+User defined	用户定义
+V2 Camera Number	V2 相机号码
+Values View	值视图
+Vehicle Desc	Desc车辆
+Vehicle ID	车辆编号
+Vehicle Number	车辆编号
+Video Files	视频文件
+Video Playback Preferences	视频播放首选项
+Video Search Folders	视频搜索文件夹
+Video Sync Database	视频同步数据库
+Video Sync Options	视频同步选项
+Video View	视频视图
+Video playback and automatic data synchronisation with MoTeC V2	播放 MoTeC V2 视频并自动同步数据
+Visible Channels	可见通道
+Visit the MoTeC website	访问MoTeC网站
+Weather	天气
+Weight	重量
+Wheel acceleration threshold	轮式加速度阈值
+Wheelbase	轮式基地
+When corrected speed is	当校正速度为
+Whenever a Workspace is Opened	当工作区打开时
+Wind Direction	风向
+Wind Heading	风向
+Wind Speed	风速
+WindSock	风袜
+WindVane	风云
+Window Duration:	窗口持续时间 :
+Window Type	窗口类型
+Window Type:	窗口类型 :
+Windowing	窗口
+Windowing and Smoothing settings will be ignored for these calculations	这些计算将忽略窗口和平滑设置
+Worksheet	工作表
+Workspace	工作区
+Workspace Location	工作区位置
+Workspace Name	工作区名称
+X Axis	X 轴
+X Axis Interval Average	X 轴间平均值
+X Scale	X 缩放
+Y Axis	Y 轴
+Y Axis Scaling	Y 轴放大
+Y Axis Units	Y 轴单位
+Y Scale	Y 缩放
+You are not authorised to export the data in this format	您没有被授权以此格式导出数据
+You will need to be provided a login account from\nyour Administrator to access the MoTeC KeyPass Server	您需要获得一个登录账户。\n您的管理员访问MoTeC KeyPass服务器
+You will need to restart i2 for these changes to take effect.	您需要重新启动i2使这些变化生效。
+Zero GPS Speed	归零GPS速度
+Zero Intercept	0 截断
+Zero Offset	零偏移
+Zoom linked	缩放链接
+Zoom linked globally	在全球范围内缩小链接
+bins	纸箱
+deg	(单位:千美元)
+degree	学位
+degrees	学位
+every	每张
+greater than	大于
+hhmm (e.g. +1000)	hhmm(例如+) :1000)
+is less than	小于( I)
+is the resultant unit of this expression.	是此表达式的后继单位。
+less than	小于
+meters	计数器
+minutes	分钟
+msec	毫秒(msec)
+packets	数据包
+packets/s	包数/s
+samples	示例
+second(s)  (Set to 0 to update as fast as possible)	第二类(选定为0以尽可能快地更新)
+secs	秒数
+when	何时
+when GPS Speed is less than	何时GPS速度小于
+when active	活动时
+when triggered	触发时
+≥ Lower Limit	• 下限
+%a / %A\tAbbreviated/Full weekday name in the locale\r\n\n%b / %B\tAbbreviated/Full month name in the locale\r\n\n%c\tDate and time representation appropriate for locale\r\n\n%d\tDay of month as a decimal number (01 - 31)\r\n\n%D\tEquivalent to %m/%d/%y\r\n\n%e\tDay of month as a decimal number (1 - 31)\r\n\n%F\tEquivalent to %Y-%m-%d\r\n\n%G\tISO 8601 week-based year as a decimal number\r\n\n%H\tHour in 24-hour format (00 - 23)\r\n\n%I\tHour in 12-hour format (01 - 12)\r\n\n%j\tDay of the year as a decimal number (001 - 366)\r\n\n%m\tMonth as a decimal number (01 - 12)\r\n\n%M\tMinute as a decimal number (00 - 59)\r\n\n%p\tThe locale's A.M./P.M. indicator for 12-hour clock\r\n\n%r\tThe locale's 12-hour clock time\r\n\n%R\tEquivalent to %%H:%%M\r\n\n%S\tSecond as a decimal number (00 - 59)\r\n\n%T\tISO 8601 time format (equivalent to %H:%M:%S)\r\n\n%u\tISO 8601 weekday as a decimal number (1 - 7 :  Monday is 1)\r\n\n%V\tISO 8601 week number as a decimal number (00 - 53)\r\n\n%x / %X\tDate/Time representation for the locale\r\n\n%y / %Y\tYear without/with century, as decimal number	%a / %A\t本地星期名称（缩写/全称）\r\n\n%b / %B\t本地月份名称（缩写/全称）\r\n\n%c\t本地日期和时间格式\r\n\n%d\t当月日期（01 - 31）\r\n\n%D\t等同于 %m/%d/%y\r\n\n%e\t当月日期（1 - 31）\r\n\n%F\t等同于 %Y-%m-%d\r\n\n%G\tISO 8601 周编号所用的年份\r\n\n%H\t24 小时制小时（00 - 23）\r\n\n%I\t12 小时制小时（01 - 12）\r\n\n%j\t一年中的第几天（001 - 366）\r\n\n%m\t月份（01 - 12）\r\n\n%M\t分钟（00 - 59）\r\n\n%p\t12 小时制的上午/下午标记\r\n\n%r\t本地 12 小时制时间\r\n\n%R\t等同于 %%H:%%M\r\n\n%S\t秒（00 - 59）\r\n\n%T\tISO 8601 时间格式（等同于 %H:%M:%S）\r\n\n%u\tISO 8601 星期编号（1 - 7，星期一为 1）\r\n\n%V\tISO 8601 周编号（00 - 53）\r\n\n%x / %X\t本地日期/时间格式\r\n\n%y / %Y\t两位/四位年份

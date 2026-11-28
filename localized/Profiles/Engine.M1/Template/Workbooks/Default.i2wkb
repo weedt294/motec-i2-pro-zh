@@ -1,0 +1,452 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Workbook Version="101" Profile="Engine.M1">
+  <Worksheets ActiveChild="常规">
+    <Worksheet Name="常规" LinkTo="Data" DataDomain="0" ShowCursorValues="1" GridSize="100,100">
+      <Controls ActiveControl="Time/Distance [1]">
+        <Control Id="MoTeC.Bar" Name="Bar [2]" Caption="ECU 电池电压" Supports="0" RectGridPts="91,76,100,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="10" MaximumValue="15" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="1" ColorBandLines="1">
+          <GaugeData Id="ECU Battery Voltage" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (1) of Bar [3]" Caption="冷却液温度" Supports="0" RectGridPts="31,76,40,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="110" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="1" ColorBandLines="1">
+          <GaugeData Id="Coolant Temperature" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (1) of Bar [4]" Caption="进气温度" Supports="0" RectGridPts="22,76,31,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="60" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="1" ColorBandLines="1">
+          <GaugeData Id="Inlet Air Temperature" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (1) of Copy (1) of Bar [3]" Caption="机油温度" Supports="0" RectGridPts="40,76,49,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="110" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="0">
+          <GaugeData Id="Engine Oil Temperature" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Dial" Name="Copy (2) of Dial [1]" Caption="发动机转速" Supports="0" RectGridPts="0,76,22,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="8000" IndicatorColor="255,0,0" IndicatorStyle="0" ColorBandStyle="2" OverrideColor="0" MajorDivisions="8" MinorDivisions="5" ScaleExponent="3" DialColorBands="1" IndicatorColorBands="0">
+          <GaugeData Id="Engine Speed" Visible="1" />
+          <ColorBandGroup>
+            <ColorBand Flags="7" Min="7000" Max="8000" Color="255,128,64" Visible="1" />
+          </ColorBandGroup>
+        </Control>
+        <Control Id="MoTeC.Dial" Name="Dial [1]" Caption="机油压力" Supports="0" RectGridPts="49,76,70,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="600" IndicatorColor="184,184,0" IndicatorStyle="0" ColorBandStyle="1" OverrideColor="0" MajorDivisions="6" MinorDivisions="5" ScaleExponent="0" ScaleDPS="0" DialColorBands="1" IndicatorColorBands="0">
+          <GaugeData Id="Engine Oil Pressure" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Dial" Name="Dial [2]" Caption="燃油压力" Supports="0" RectGridPts="70,76,91,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="600" IndicatorColor="255,32,224" IndicatorStyle="0" ColorBandStyle="1" OverrideColor="0" MajorDivisions="6" MinorDivisions="5" ScaleExponent="0" ScaleDPS="0" DialColorBands="1" IndicatorColorBands="0">
+          <GaugeData Id="Fuel Pressure" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.TimeDistance" Name="Time/Distance [1]" Supports="0" RectGridPts="0,0,100,76" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" DataExtent="-1" Version="2" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowBands="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+          <Graphs ActivateChild="Group 6">
+            <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="0" BottomEdge="295" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Speed">
+                <Trace Id="Engine Speed" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 3" ScaleMode="1" ScaleMin="0" ScaleMax="120">
+              <Edges Mode="0" TopEdge="295" BottomEdge="592" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Oil Temperature">
+                <Trace Id="Inlet Air Temperature" Visible="1" />
+                <Trace Id="Coolant Temperature" Visible="1" />
+                <Trace Id="Engine Oil Temperature" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="592" BottomEdge="844" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Fuel Pressure">
+                <Trace Id="Engine Oil Pressure" Visible="1" />
+                <Trace Id="Fuel Pressure" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 6" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="844" BottomEdge="1000" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="ECU Battery Voltage">
+                <Trace Id="ECU Battery Voltage" Visible="1" />
+              </Traces>
+            </Graph>
+          </Graphs>
+          <Cursor Version="1" Type="1" Snap="1" />
+        </Control>
+      </Controls>
+    </Worksheet>
+    <Worksheet Name="燃油/点火" LinkTo="Data" DataDomain="0" ShowCursorValues="0" GridSize="100,100">
+      <Controls ActiveControl="Copy (2) of Copy (1) of Bar [3]">
+        <Control Id="MoTeC.Bar" Name="Bar [1]" Caption="节气门开度" Supports="0" RectGridPts="19,76,27,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="100" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="0">
+          <GaugeData Id="Throttle Position" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Bar [2]" Caption="λ 值 1" Supports="0" RectGridPts="62,76,79,88" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0.8" MaximumValue="1.1" Style="1,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="1">
+          <GaugeData Id="Exhaust Lambda Bank 1" Visible="1" />
+          <ColorBandGroup>
+            <ColorBand Flags="7" Min="0.85" Max="0.95" Color="0,128,0" Visible="1" />
+          </ColorBandGroup>
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (1) of Bar [2]" Caption="λ 值 2" Supports="0" RectGridPts="62,88,79,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0.8" MaximumValue="1.1" Style="1,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="1">
+          <GaugeData Id="Exhaust Lambda Bank 2" Visible="1" />
+          <ColorBandGroup>
+            <ColorBand Flags="7" Min="0.85" Max="0.95" Color="0,128,0" Visible="1" />
+          </ColorBandGroup>
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (1) of Bar [3]" Caption="主喷油器占空比" Supports="0" RectGridPts="54,76,62,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="79.7" MaximumValue="93.1" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="0">
+          <GaugeData Id="Fuel Injector Primary Duty Cycle" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (1) of Copy (1) of Bar [3]" Caption="燃油压力" Supports="0" RectGridPts="46,76,54,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="79.7" MaximumValue="93.1" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="0">
+          <GaugeData Id="Fuel Pressure" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Bar" Name="Copy (2) of Copy (1) of Bar [3]" Caption="点火正时" Supports="0" RectGridPts="92,76,100,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="40" Style="2,0,0" OriginStyle="1,0,0" CustomOrigin="0" ColorBanding="0" ColorBandLines="0">
+          <GaugeData Id="Ignition Timing" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.Dial" Name="Dial [1]" Caption="发动机转速" Supports="0" RectGridPts="0,76,19,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="8000" IndicatorColor="255,0,0" IndicatorStyle="0" ColorBandStyle="2" OverrideColor="0" MajorDivisions="8" MinorDivisions="5" ScaleExponent="3" DialColorBands="1" IndicatorColorBands="0">
+          <GaugeData Id="Engine Speed" Visible="1" />
+          <ColorBandGroup>
+            <ColorBand Flags="7" Min="7000" Max="8000" Color="255,128,64" Visible="1" />
+          </ColorBandGroup>
+        </Control>
+        <Control Id="MoTeC.Dial" Name="Dial [3]" Caption="进气歧管压力" Supports="0" RectGridPts="27,76,46,100" DisplayTitleBar="1" UseDefaultFont="1" LinkTo="Data" ScaleMode="0" MinimumValue="0" MaximumValue="250" IndicatorColor="0,175,255" IndicatorStyle="0" ColorBandStyle="1" OverrideColor="0" MajorDivisions="5" MinorDivisions="5" ScaleExponent="0" ScaleDPS="0" DialColorBands="1" IndicatorColorBands="0">
+          <GaugeData Id="Inlet Manifold Pressure" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.NumericGauge" Name="Numeric Gauge [1]" Caption="排气 λ 值" Supports="0" RectGridPts="79,76,92,100" DisplayTitleBar="1" UseDefaultFont="0" Font="-27,0,0,0,400,0,0,0,0,3,2,1,34,Tahoma" LinkTo="Data">
+          <GaugeData Id="Exhaust Lambda" Visible="1" />
+          <ColorBandGroup />
+        </Control>
+        <Control Id="MoTeC.TimeDistance" Name="Time/Distance [1]" Supports="0" RectGridPts="0,0,100,76" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" DataExtent="-1" Version="2" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowBands="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+          <Graphs ActivateChild="Group 7">
+            <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="0" BottomEdge="115" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Speed">
+                <Trace Id="Engine Speed" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="115" BottomEdge="205" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Throttle Position">
+                <Trace Id="Throttle Position" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 6" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="205" BottomEdge="300" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Inlet Manifold Pressure">
+                <Trace Id="Inlet Manifold Pressure" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="300" BottomEdge="419" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Fuel Pressure">
+                <Trace Id="Fuel Pressure" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 5" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="419" BottomEdge="536" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Fuel Injector Primary Duty Cycle">
+                <Trace Id="Fuel Injector Primary Duty Cycle" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 2" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="536" BottomEdge="904" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Exhaust Lambda Bank 1">
+                <Trace Id="Exhaust Lambda Bank 1" Visible="1" />
+                <Trace Id="Exhaust Lambda Bank 2" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 7" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="904" BottomEdge="1000" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Ignition Timing">
+                <Trace Id="Ignition Timing" Visible="1" />
+              </Traces>
+            </Graph>
+          </Graphs>
+          <Cursor Version="1" Type="1" Snap="1" />
+        </Control>
+      </Controls>
+    </Worksheet>
+    <Worksheet Name="混合气图" LinkTo="Data" DataDomain="0" ShowCursorValues="0" GridSize="100,100">
+      <Controls ActiveControl="Mixture Map [1]">
+        <Control Id="MoTeC.MixtureMap" Name="Mixture Map [1]" Supports="0" RectGridPts="0,0,100,100" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" DataExtent="0" Version="2" XChannel="Engine Speed" ZChannel="Throttle Position" XScaleMode="1" XScaleMin="3000" XScaleMax="7000" YScaleMode="0" ZScaleMode="0" ShowGridLines="1" ShowGradient="1" ShowColorBinSamples="1" Style="2" Size="1" ShowLines="0" ShowRegEquation="0" LinePointMode="2" TileMode="1" TileActiveChan="0" TileAutoCols="1" TileCols="2" ActiveTrace="0" MMVersion="1" TrendInterval="100" TrendLineWidth="2" LambdaThreshold="0.5" GearChangeFilter="1" MinRPMRateThreshold="-2500" MaxRPMRateThreshold="2500" GearChangeDelay="500000" RPMFilterTime="250000" LambdaDelay="150000">
+          <Trace YChannel="Exhaust Lambda Bank 1" Visible="1" YDelay="150000" />
+          <Trace YChannel="Exhaust Lambda Bank 2" Visible="1" YDelay="150000" />
+          <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="0,174,0" AxisChanColor="184,184,0" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="1" GreaterMaxBand="0" LessMinBand="0" BandMode="0" DataMin="0" DataMax="100" BandWidth="10" BandCount="11">
+            <ColorBand Flags="7" Min="-5" Max="5" Color="64,64,255" Visible="1" />
+            <ColorBand Flags="7" Min="5" Max="15" Color="64,140,255" Visible="1" />
+            <ColorBand Flags="7" Min="15" Max="25" Color="64,217,255" Visible="1" />
+            <ColorBand Flags="7" Min="25" Max="35" Color="64,255,217" Visible="1" />
+            <ColorBand Flags="7" Min="35" Max="45" Color="64,255,140" Visible="1" />
+            <ColorBand Flags="7" Min="45" Max="55" Color="64,255,64" Visible="1" />
+            <ColorBand Flags="7" Min="55" Max="65" Color="140,255,64" Visible="1" />
+            <ColorBand Flags="7" Min="65" Max="75" Color="217,255,64" Visible="1" />
+            <ColorBand Flags="7" Min="75" Max="85" Color="255,217,64" Visible="1" />
+            <ColorBand Flags="7" Min="85" Max="95" Color="255,140,64" Visible="1" />
+            <ColorBand Flags="15" Min="95" Max="105" Color="255,64,64" Visible="1" />
+          </EvenWidthBandAxis>
+        </Control>
+      </Controls>
+    </Worksheet>
+    <Worksheet Name="转速直方图" LinkTo="Data" DataDomain="0" ShowCursorValues="0" GridSize="100,100">
+      <Controls ActiveControl="Histogram [1]">
+        <Control Id="MoTeC.Histogram" Name="Histogram [1]" Supports="0" RectGridPts="0,0,100,74" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" ShowColorLegend="1" DataExtent="0" Version="1" SecondChannel="Throttle Position" XScaleMode="0" XSecondScaleMode="0" YUnitMode="1" YScaleMode="1" YScale="8" YAllowOverrides="0" YExcludeUntrusted="1" Style="1" TileMode="1" TileAutoCols="1" TileCols="1" BinLabelStep="5" UseColors="1" InvertColors="0" StackLines="0" ShowColorBinSamples="1" CondensedAxes="1" ActiveTrace="0">
+          <HistoTrace Id="Engine Speed" Visible="1" />
+          <HistoMainBins>
+            <EvenWidthBandAxis PaletteMode="1" GradientMode="0" BandChanColor="0,0,0" AxisChanColor="0,0,0" Color1="0,0,255" Color2="255,0,0" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" BandMode="0" DataMin="0" DataMax="8000" BandWidth="200" BandCount="40">
+              <ColorBand Flags="2" Min="0" Max="0" Color="0,0,255" Visible="1" />
+              <ColorBand Flags="7" Min="0" Max="200" Color="0,26,255" Visible="1" />
+              <ColorBand Flags="7" Min="200" Max="400" Color="0,51,255" Visible="1" />
+              <ColorBand Flags="7" Min="400" Max="600" Color="0,77,255" Visible="1" />
+              <ColorBand Flags="7" Min="600" Max="800" Color="0,102,255" Visible="1" />
+              <ColorBand Flags="7" Min="800" Max="1000" Color="0,128,255" Visible="1" />
+              <ColorBand Flags="7" Min="1000" Max="1200" Color="0,147,255" Visible="1" />
+              <ColorBand Flags="7" Min="1200" Max="1400" Color="0,172,255" Visible="1" />
+              <ColorBand Flags="7" Min="1400" Max="1600" Color="0,198,255" Visible="1" />
+              <ColorBand Flags="7" Min="1600" Max="1800" Color="0,223,255" Visible="1" />
+              <ColorBand Flags="7" Min="1800" Max="2000" Color="0,249,255" Visible="1" />
+              <ColorBand Flags="7" Min="2000" Max="2200" Color="0,255,236" Visible="1" />
+              <ColorBand Flags="7" Min="2200" Max="2400" Color="0,255,210" Visible="1" />
+              <ColorBand Flags="7" Min="2400" Max="2600" Color="0,255,185" Visible="1" />
+              <ColorBand Flags="7" Min="2600" Max="2800" Color="0,255,159" Visible="1" />
+              <ColorBand Flags="7" Min="2800" Max="3000" Color="0,255,134" Visible="1" />
+              <ColorBand Flags="7" Min="3000" Max="3200" Color="0,255,115" Visible="1" />
+              <ColorBand Flags="7" Min="3200" Max="3400" Color="0,255,89" Visible="1" />
+              <ColorBand Flags="7" Min="3400" Max="3600" Color="0,255,64" Visible="1" />
+              <ColorBand Flags="7" Min="3600" Max="3800" Color="0,255,38" Visible="1" />
+              <ColorBand Flags="7" Min="3800" Max="4000" Color="0,255,13" Visible="1" />
+              <ColorBand Flags="7" Min="4000" Max="4200" Color="13,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="4200" Max="4400" Color="38,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="4400" Max="4600" Color="64,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="4600" Max="4800" Color="89,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="4800" Max="5000" Color="115,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="5000" Max="5200" Color="134,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="5200" Max="5400" Color="159,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="5400" Max="5600" Color="185,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="5600" Max="5800" Color="210,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="5800" Max="6000" Color="236,255,0" Visible="1" />
+              <ColorBand Flags="7" Min="6000" Max="6200" Color="255,249,0" Visible="1" />
+              <ColorBand Flags="7" Min="6200" Max="6400" Color="255,223,0" Visible="1" />
+              <ColorBand Flags="7" Min="6400" Max="6600" Color="255,198,0" Visible="1" />
+              <ColorBand Flags="7" Min="6600" Max="6800" Color="255,172,0" Visible="1" />
+              <ColorBand Flags="7" Min="6800" Max="7000" Color="255,147,0" Visible="1" />
+              <ColorBand Flags="7" Min="7000" Max="7200" Color="255,128,0" Visible="1" />
+              <ColorBand Flags="7" Min="7200" Max="7400" Color="255,102,0" Visible="1" />
+              <ColorBand Flags="7" Min="7400" Max="7600" Color="255,77,0" Visible="1" />
+              <ColorBand Flags="7" Min="7600" Max="7800" Color="255,51,0" Visible="1" />
+              <ColorBand Flags="15" Min="7800" Max="8000" Color="255,26,0" Visible="1" />
+              <ColorBand Flags="1" Min="8000" Max="8000" Color="255,0,0" Visible="1" />
+            </EvenWidthBandAxis>
+          </HistoMainBins>
+          <HistoColorBands>
+            <EvenWidthBandAxis PaletteMode="1" GradientMode="1" BandChanColor="0,174,0" AxisChanColor="255,0,0" Color1="64,64,255" Color2="255,64,64" ReversGradient="0" CentredBands="0" GreaterMaxBand="1" LessMinBand="1" BandMode="0" DataMin="0" DataMax="100" BandWidth="10" BandCount="10">
+              <ColorBand Flags="2" Min="0" Max="0" Color="64,64,255" Visible="1" />
+              <ColorBand Flags="7" Min="0" Max="10" Color="64,136,255" Visible="1" />
+              <ColorBand Flags="7" Min="10" Max="20" Color="64,203,255" Visible="1" />
+              <ColorBand Flags="7" Min="20" Max="30" Color="64,255,236" Visible="1" />
+              <ColorBand Flags="7" Min="30" Max="40" Color="64,255,169" Visible="1" />
+              <ColorBand Flags="7" Min="40" Max="50" Color="64,255,98" Visible="1" />
+              <ColorBand Flags="7" Min="50" Max="60" Color="98,255,64" Visible="1" />
+              <ColorBand Flags="7" Min="60" Max="70" Color="169,255,64" Visible="1" />
+              <ColorBand Flags="7" Min="70" Max="80" Color="236,255,64" Visible="1" />
+              <ColorBand Flags="7" Min="80" Max="90" Color="255,203,64" Visible="1" />
+              <ColorBand Flags="15" Min="90" Max="100" Color="255,136,64" Visible="1" />
+              <ColorBand Flags="1" Min="100" Max="100" Color="255,64,64" Visible="1" />
+            </EvenWidthBandAxis>
+          </HistoColorBands>
+        </Control>
+        <Control Id="MoTeC.Outing" Name="Outing Graph [1]" Supports="0" RectGridPts="0,74,100,100" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" DataExtent="-1" Version="2" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowBands="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+          <Graphs ActivateChild="Group 1">
+            <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="0" BottomEdge="1000" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Speed">
+                <Trace Id="Engine Speed" Visible="1" />
+              </Traces>
+            </Graph>
+          </Graphs>
+          <Cursor Version="1" Type="1" Snap="1" />
+        </Control>
+      </Controls>
+    </Worksheet>
+    <Worksheet Name="电子节气门" LinkTo="Data" DataDomain="0" ShowCursorValues="0" GridSize="100,100">
+      <Controls ActiveControl="Time/Distance [1]">
+        <Control Id="MoTeC.TimeDistance" Name="Time/Distance [1]" Supports="0" RectGridPts="0,0,100,100" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" DataExtent="-1" Version="2" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowBands="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+          <Graphs ActivateChild="Group 5">
+            <Graph Name="Group 3" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="0" BottomEdge="250" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Speed">
+                <Trace Id="Engine Speed" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 5" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="250" BottomEdge="500" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Throttle Position">
+                <Trace Id="Throttle Pedal" Visible="1" />
+                <Trace Id="Throttle Position" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="500" BottomEdge="750" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Throttle Aim">
+                <Trace Id="Throttle Pedal" Visible="1" />
+                <Trace Id="Throttle Aim" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 4" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="750" BottomEdge="1000" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Throttle Position">
+                <Trace Id="Throttle Position" Visible="1" />
+                <Trace Id="Throttle Pedal" Visible="1" />
+              </Traces>
+            </Graph>
+          </Graphs>
+          <Cursor Version="1" Type="1" Snap="1" />
+        </Control>
+      </Controls>
+    </Worksheet>
+    <Worksheet Name="备用 1" LinkTo="Data" DataDomain="0" ShowCursorValues="1" GridSize="100,100">
+      <Controls ActiveControl="Time/Distance [1]">
+        <Control Id="MoTeC.TimeDistance" Name="Time/Distance [1]" Supports="0" RectGridPts="0,0,100,100" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" DataExtent="-1" Version="2" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="1" KeyMode="0" KeyPos="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowBands="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+          <Graphs ActivateChild="Group 5">
+            <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="0" BottomEdge="526" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Speed">
+                <Trace Id="Engine Speed" Visible="1" />
+              </Traces>
+            </Graph>
+            <Graph Name="Group 5" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="526" BottomEdge="1000" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Throttle Position">
+                <Trace Id="Throttle Position" Visible="1" />
+              </Traces>
+            </Graph>
+          </Graphs>
+          <Cursor Version="1" Type="1" Snap="1" />
+        </Control>
+      </Controls>
+    </Worksheet>
+    <Worksheet Name="备用 2" LinkTo="Data" DataDomain="0" ShowCursorValues="1" GridSize="100,100">
+      <Controls ActiveControl="Time/Distance [1]">
+        <Control Id="MoTeC.TimeDistance" Name="Time/Distance [1]" Supports="0" RectGridPts="0,0,100,100" DisplayTitleBar="0" LinkTo="Data" LinkZoom="1" ModeId="0" ShowDataLegend="1" DataExtent="-1" Version="2" TraceLineWidth="1" TracePointSize="3" TraceStyle="0" LinkCursor="1" LinkDatum="1" ShowKeyValues="1" ShowKeyStats="0" KeyMode="0" KeyPos="1" ShowXAxis="1" ShowXAxisScrollBar="0" ShowYAxis="1" ShowYAxisScrollBar="1" ShowMarkers="1" ShowBands="0" BandGroup="" BandMode="0" OverlapMode="0" VariancePos="0.25" VarianceAutoScale="1">
+          <Graphs ActivateChild="Group 1">
+            <Graph Name="Group 1" ScaleMode="2" ScaleMin="0" ScaleMax="1">
+              <Edges Mode="0" TopEdge="0" BottomEdge="1000" />
+              <Edges Mode="1" TopEdge="0" BottomEdge="1000" />
+              <Lines>
+                <Line Index="0" Enabled="1" Value="0" Color="0,0,0" />
+                <Line Index="1" Enabled="0" Value="0" Color="0,0,248" />
+                <Line Index="2" Enabled="0" Value="0" Color="248,0,0" />
+              </Lines>
+              <Traces ActiveTrace="Engine Speed">
+                <Trace Id="Engine Speed" Visible="1" />
+              </Traces>
+            </Graph>
+          </Graphs>
+          <Cursor Version="1" Type="1" Snap="1" />
+        </Control>
+      </Controls>
+    </Worksheet>
+  </Worksheets>
+</Workbook>
